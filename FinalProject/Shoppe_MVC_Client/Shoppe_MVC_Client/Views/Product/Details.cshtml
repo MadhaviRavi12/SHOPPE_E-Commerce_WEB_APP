@@ -1,0 +1,66 @@
+﻿@model Shoppe_MVC_Client.Models.HomeProductDto
+@{
+    ViewBag.Title = Model?.ProductName ?? "Product";
+    var isAuthed = Session["Jwt"] != null;
+    var role = Session["Role"] as int?;
+    bool isCustomer = isAuthed && role == 3;
+}
+
+<div class="row">
+    <div class="col-md-5">
+        <div class="product-img-wrapper" style="height:360px;">
+            <img src="@Model.ImageUrl" class="product-img" alt="@Model.ProductName" style="height:360px;" />
+        </div>
+    </div>
+    <div class="col-md-7">
+        <h3>@Model.ProductName</h3>
+        <div class="mb-2 text-muted">@Model.CategoryName</div>
+        <div class="h4">₹@Model.Price</div>
+        @if (Model.IsOutOfStock)
+        {
+            <div class="badge badge-danger">Out of stock</div>
+        }
+
+        <div class="mt-4 btn-group">
+            @if (!isCustomer)
+            {
+                <a href="@Url.Action("RoleSelect","Auth")" class="btn btn-primary">Login to Buy</a>
+            }
+            else
+            {
+                using (Html.BeginForm("AddToCart", "Customer", FormMethod.Post))
+                {
+                    <input type="hidden" name="productId" value="@Model.ProductId" />
+                    <button class="btn btn-success" @(Model.IsOutOfStock ? "disabled" : "")>Add to Cart</button>
+                }
+                using (Html.BeginForm("AddToWishlist", "Customer", FormMethod.Post))
+                {
+                    <input type="hidden" name="productId" value="@Model.ProductId" />
+                    <button class="btn btn-outline-secondary">Add to Wishlist</button>
+                }
+                using (Html.BeginForm("AddToCompare", "Customer", FormMethod.Post))
+                {
+                    <input type="hidden" name="productId" value="@Model.ProductId" />
+                    <button class="btn btn-outline-info">Compare</button>
+                }
+            }
+        </div>
+    </div>
+</div>
+
+<style>
+    .product-img-wrapper {
+        overflow: hidden;
+        background: #f7f7f7;
+    }
+
+    .product-img {
+        width: 100%;
+        object-fit: cover;
+        transition: transform .2s ease;
+    }
+
+    .product-img-wrapper:hover .product-img {
+        transform: scale(1.05);
+    }
+</style>

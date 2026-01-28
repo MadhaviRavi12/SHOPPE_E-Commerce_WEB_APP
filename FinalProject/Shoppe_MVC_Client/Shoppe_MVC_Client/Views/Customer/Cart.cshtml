@@ -1,0 +1,51 @@
+﻿@model IEnumerable<Shoppe_MVC_Client.Models.CartItemDto>
+@{
+    ViewBag.Title = "My Cart";
+    decimal grandTotal = Model?.Sum(x => x.Total) ?? 0m;
+}
+<h3>My Cart</h3>
+
+@if (!(Model?.Any() ?? false))
+{
+    <div class="alert alert-info">Your cart is empty.</div>
+}
+else
+{
+    <table class="table align-middle">
+        <thead class="thead-light">
+            <tr>
+                <th>Product</th>
+                <th style="width:140px;">Quantity</th>
+                <th style="width:120px;">Price</th>
+                <th style="width:120px;">Total</th>
+            </tr>
+        </thead>
+        <tbody>
+            @foreach (var c in Model)
+            {
+                <tr>
+                    <td>@c.ProductName</td>
+                    <td>
+                        @using (Html.BeginForm("UpdateCart", "Customer", FormMethod.Post, new { @class = "form-inline" }))
+                        {
+                            <input type="hidden" name="productId" value="@c.ProductId" />
+                            <input type="number" name="qty" value="@c.Quantity" min="0" class="form-control form-control-sm mr-1" style="width:70px;" />
+                            <button class="btn btn-sm btn-outline-secondary">Update</button>
+                        }
+                    </td>
+                    <td>₹@c.Price</td>
+                    <td><strong>₹@c.Total</strong></td>
+                </tr>
+            }
+        </tbody>
+    </table>
+
+    <div class="d-flex justify-content-between">
+        <a class="btn btn-outline-primary" href="@Url.Action("Index","Home")">Continue Shopping</a>
+
+        @using (Html.BeginForm("PlaceOrder", "Customer", FormMethod.Post))
+        {
+            <button class="btn btn-success">Place Order (₹@grandTotal)</button>
+        }
+    </div>
+}

@@ -1,0 +1,1215 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\logeshwaranv\\Desktop\\ChapterEnd\\FinalProject\\Shoppe_MVC_Client\\Shoppe_MVC_Client\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{0BB73FE9-A5D8-442E-B572-7399EF9A69D1}|Shoppe_MVC_Client.csproj|c:\\users\\logeshwaranv\\desktop\\chapterend\\finalproject\\shoppe_mvc_client\\shoppe_mvc_client\\models\\wishlistdtos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0BB73FE9-A5D8-442E-B572-7399EF9A69D1}|Shoppe_MVC_Client.csproj|solutionrelative:models\\wishlistdtos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0BB73FE9-A5D8-442E-B572-7399EF9A69D1}|Shoppe_MVC_Client.csproj|C:\\Users\\logeshwaranv\\Desktop\\ChapterEnd\\FinalProject\\Shoppe_MVC_Client\\Shoppe_MVC_Client\\views\\customer\\wishlist.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{0BB73FE9-A5D8-442E-B572-7399EF9A69D1}|Shoppe_MVC_Client.csproj|solutionrelative:views\\customer\\wishlist.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0BB73FE9-A5D8-442E-B572-7399EF9A69D1}|Shoppe_MVC_Client.csproj|C:\\Users\\logeshwaranv\\Desktop\\ChapterEnd\\FinalProject\\Shoppe_MVC_Client\\Shoppe_MVC_Client\\web.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{0BB73FE9-A5D8-442E-B572-7399EF9A69D1}|Shoppe_MVC_Client.csproj|solutionrelative:web.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0BB73FE9-A5D8-442E-B572-7399EF9A69D1}|Shoppe_MVC_Client.csproj|C:\\Users\\logeshwaranv\\Desktop\\ChapterEnd\\FinalProject\\Shoppe_MVC_Client\\Shoppe_MVC_Client\\views\\customer\\track.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{0BB73FE9-A5D8-442E-B572-7399EF9A69D1}|Shoppe_MVC_Client.csproj|solutionrelative:views\\customer\\track.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0BB73FE9-A5D8-442E-B572-7399EF9A69D1}|Shoppe_MVC_Client.csproj|C:\\Users\\logeshwaranv\\Desktop\\ChapterEnd\\FinalProject\\Shoppe_MVC_Client\\Shoppe_MVC_Client\\content\\site.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{0BB73FE9-A5D8-442E-B572-7399EF9A69D1}|Shoppe_MVC_Client.csproj|solutionrelative:content\\site.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0BB73FE9-A5D8-442E-B572-7399EF9A69D1}|Shoppe_MVC_Client.csproj|C:\\Users\\logeshwaranv\\Desktop\\ChapterEnd\\FinalProject\\Shoppe_MVC_Client\\Shoppe_MVC_Client\\views\\home\\search.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{0BB73FE9-A5D8-442E-B572-7399EF9A69D1}|Shoppe_MVC_Client.csproj|solutionrelative:views\\home\\search.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0BB73FE9-A5D8-442E-B572-7399EF9A69D1}|Shoppe_MVC_Client.csproj|C:\\Users\\logeshwaranv\\Desktop\\ChapterEnd\\FinalProject\\Shoppe_MVC_Client\\Shoppe_MVC_Client\\app_start\\routeconfig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0BB73FE9-A5D8-442E-B572-7399EF9A69D1}|Shoppe_MVC_Client.csproj|solutionrelative:app_start\\routeconfig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0BB73FE9-A5D8-442E-B572-7399EF9A69D1}|Shoppe_MVC_Client.csproj|C:\\Users\\logeshwaranv\\Desktop\\ChapterEnd\\FinalProject\\Shoppe_MVC_Client\\Shoppe_MVC_Client\\views\\auth\\roleselect.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{0BB73FE9-A5D8-442E-B572-7399EF9A69D1}|Shoppe_MVC_Client.csproj|solutionrelative:views\\auth\\roleselect.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0BB73FE9-A5D8-442E-B572-7399EF9A69D1}|Shoppe_MVC_Client.csproj|C:\\Users\\logeshwaranv\\Desktop\\ChapterEnd\\FinalProject\\Shoppe_MVC_Client\\Shoppe_MVC_Client\\models\\auth\\retailerregisterdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0BB73FE9-A5D8-442E-B572-7399EF9A69D1}|Shoppe_MVC_Client.csproj|solutionrelative:models\\auth\\retailerregisterdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0BB73FE9-A5D8-442E-B572-7399EF9A69D1}|Shoppe_MVC_Client.csproj|C:\\Users\\logeshwaranv\\Desktop\\ChapterEnd\\FinalProject\\Shoppe_MVC_Client\\Shoppe_MVC_Client\\views\\auth\\retailerregister.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{0BB73FE9-A5D8-442E-B572-7399EF9A69D1}|Shoppe_MVC_Client.csproj|solutionrelative:views\\auth\\retailerregister.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0BB73FE9-A5D8-442E-B572-7399EF9A69D1}|Shoppe_MVC_Client.csproj|C:\\Users\\logeshwaranv\\Desktop\\ChapterEnd\\FinalProject\\Shoppe_MVC_Client\\Shoppe_MVC_Client\\services\\retailerprofiledto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0BB73FE9-A5D8-442E-B572-7399EF9A69D1}|Shoppe_MVC_Client.csproj|solutionrelative:services\\retailerprofiledto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0BB73FE9-A5D8-442E-B572-7399EF9A69D1}|Shoppe_MVC_Client.csproj|C:\\Users\\logeshwaranv\\Desktop\\ChapterEnd\\FinalProject\\Shoppe_MVC_Client\\Shoppe_MVC_Client\\services\\retailerproductdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0BB73FE9-A5D8-442E-B572-7399EF9A69D1}|Shoppe_MVC_Client.csproj|solutionrelative:services\\retailerproductdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0BB73FE9-A5D8-442E-B572-7399EF9A69D1}|Shoppe_MVC_Client.csproj|C:\\Users\\logeshwaranv\\Desktop\\ChapterEnd\\FinalProject\\Shoppe_MVC_Client\\Shoppe_MVC_Client\\views\\auth\\retailerlogin.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{0BB73FE9-A5D8-442E-B572-7399EF9A69D1}|Shoppe_MVC_Client.csproj|solutionrelative:views\\auth\\retailerlogin.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0BB73FE9-A5D8-442E-B572-7399EF9A69D1}|Shoppe_MVC_Client.csproj|C:\\Users\\logeshwaranv\\Desktop\\ChapterEnd\\FinalProject\\Shoppe_MVC_Client\\Shoppe_MVC_Client\\viewmodels\\retailerdashboardvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0BB73FE9-A5D8-442E-B572-7399EF9A69D1}|Shoppe_MVC_Client.csproj|solutionrelative:viewmodels\\retailerdashboardvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0BB73FE9-A5D8-442E-B572-7399EF9A69D1}|Shoppe_MVC_Client.csproj|C:\\Users\\logeshwaranv\\Desktop\\ChapterEnd\\FinalProject\\Shoppe_MVC_Client\\Shoppe_MVC_Client\\controllers\\retailercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0BB73FE9-A5D8-442E-B572-7399EF9A69D1}|Shoppe_MVC_Client.csproj|solutionrelative:controllers\\retailercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0BB73FE9-A5D8-442E-B572-7399EF9A69D1}|Shoppe_MVC_Client.csproj|C:\\Users\\logeshwaranv\\Desktop\\ChapterEnd\\FinalProject\\Shoppe_MVC_Client\\Shoppe_MVC_Client\\services\\retailerapi.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0BB73FE9-A5D8-442E-B572-7399EF9A69D1}|Shoppe_MVC_Client.csproj|solutionrelative:services\\retailerapi.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0BB73FE9-A5D8-442E-B572-7399EF9A69D1}|Shoppe_MVC_Client.csproj|C:\\Users\\logeshwaranv\\Desktop\\ChapterEnd\\FinalProject\\Shoppe_MVC_Client\\Shoppe_MVC_Client\\models\\auth\\resetpasswordrequestdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0BB73FE9-A5D8-442E-B572-7399EF9A69D1}|Shoppe_MVC_Client.csproj|solutionrelative:models\\auth\\resetpasswordrequestdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0BB73FE9-A5D8-442E-B572-7399EF9A69D1}|Shoppe_MVC_Client.csproj|C:\\Users\\logeshwaranv\\Desktop\\ChapterEnd\\FinalProject\\Shoppe_MVC_Client\\Shoppe_MVC_Client\\services\\productsapi.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0BB73FE9-A5D8-442E-B572-7399EF9A69D1}|Shoppe_MVC_Client.csproj|solutionrelative:services\\productsapi.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0BB73FE9-A5D8-442E-B572-7399EF9A69D1}|Shoppe_MVC_Client.csproj|C:\\Users\\logeshwaranv\\Desktop\\ChapterEnd\\FinalProject\\Shoppe_MVC_Client\\Shoppe_MVC_Client\\controllers\\productcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0BB73FE9-A5D8-442E-B572-7399EF9A69D1}|Shoppe_MVC_Client.csproj|solutionrelative:controllers\\productcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0BB73FE9-A5D8-442E-B572-7399EF9A69D1}|Shoppe_MVC_Client.csproj|C:\\Users\\logeshwaranv\\Desktop\\ChapterEnd\\FinalProject\\Shoppe_MVC_Client\\Shoppe_MVC_Client\\services\\productaddrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0BB73FE9-A5D8-442E-B572-7399EF9A69D1}|Shoppe_MVC_Client.csproj|solutionrelative:services\\productaddrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0BB73FE9-A5D8-442E-B572-7399EF9A69D1}|Shoppe_MVC_Client.csproj|C:\\Users\\logeshwaranv\\Desktop\\ChapterEnd\\FinalProject\\Shoppe_MVC_Client\\Shoppe_MVC_Client\\views\\admin\\pendingretailers.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{0BB73FE9-A5D8-442E-B572-7399EF9A69D1}|Shoppe_MVC_Client.csproj|solutionrelative:views\\admin\\pendingretailers.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0BB73FE9-A5D8-442E-B572-7399EF9A69D1}|Shoppe_MVC_Client.csproj|C:\\Users\\logeshwaranv\\Desktop\\ChapterEnd\\FinalProject\\Shoppe_MVC_Client\\Shoppe_MVC_Client\\services\\pendingretailerdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0BB73FE9-A5D8-442E-B572-7399EF9A69D1}|Shoppe_MVC_Client.csproj|solutionrelative:services\\pendingretailerdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0BB73FE9-A5D8-442E-B572-7399EF9A69D1}|Shoppe_MVC_Client.csproj|C:\\Users\\logeshwaranv\\Desktop\\ChapterEnd\\FinalProject\\Shoppe_MVC_Client\\Shoppe_MVC_Client\\views\\admin\\pendingproducts.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{0BB73FE9-A5D8-442E-B572-7399EF9A69D1}|Shoppe_MVC_Client.csproj|solutionrelative:views\\admin\\pendingproducts.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0BB73FE9-A5D8-442E-B572-7399EF9A69D1}|Shoppe_MVC_Client.csproj|C:\\Users\\logeshwaranv\\Desktop\\ChapterEnd\\FinalProject\\Shoppe_MVC_Client\\Shoppe_MVC_Client\\services\\pendingproductdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0BB73FE9-A5D8-442E-B572-7399EF9A69D1}|Shoppe_MVC_Client.csproj|solutionrelative:services\\pendingproductdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0BB73FE9-A5D8-442E-B572-7399EF9A69D1}|Shoppe_MVC_Client.csproj|C:\\Users\\logeshwaranv\\Desktop\\ChapterEnd\\FinalProject\\Shoppe_MVC_Client\\Shoppe_MVC_Client\\views\\customer\\orders.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{0BB73FE9-A5D8-442E-B572-7399EF9A69D1}|Shoppe_MVC_Client.csproj|solutionrelative:views\\customer\\orders.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0BB73FE9-A5D8-442E-B572-7399EF9A69D1}|Shoppe_MVC_Client.csproj|C:\\Users\\logeshwaranv\\Desktop\\ChapterEnd\\FinalProject\\Shoppe_MVC_Client\\Shoppe_MVC_Client\\views\\admin\\orders.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{0BB73FE9-A5D8-442E-B572-7399EF9A69D1}|Shoppe_MVC_Client.csproj|solutionrelative:views\\admin\\orders.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0BB73FE9-A5D8-442E-B572-7399EF9A69D1}|Shoppe_MVC_Client.csproj|C:\\Users\\logeshwaranv\\Desktop\\ChapterEnd\\FinalProject\\Shoppe_MVC_Client\\Shoppe_MVC_Client\\models\\orderdtos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0BB73FE9-A5D8-442E-B572-7399EF9A69D1}|Shoppe_MVC_Client.csproj|solutionrelative:models\\orderdtos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0BB73FE9-A5D8-442E-B572-7399EF9A69D1}|Shoppe_MVC_Client.csproj|C:\\Users\\logeshwaranv\\Desktop\\ChapterEnd\\FinalProject\\Shoppe_MVC_Client\\Shoppe_MVC_Client\\views\\admin\\orderdetails.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{0BB73FE9-A5D8-442E-B572-7399EF9A69D1}|Shoppe_MVC_Client.csproj|solutionrelative:views\\admin\\orderdetails.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0BB73FE9-A5D8-442E-B572-7399EF9A69D1}|Shoppe_MVC_Client.csproj|C:\\Users\\logeshwaranv\\Desktop\\ChapterEnd\\FinalProject\\Shoppe_MVC_Client\\Shoppe_MVC_Client\\views\\retailer\\myproducts.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{0BB73FE9-A5D8-442E-B572-7399EF9A69D1}|Shoppe_MVC_Client.csproj|solutionrelative:views\\retailer\\myproducts.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0BB73FE9-A5D8-442E-B572-7399EF9A69D1}|Shoppe_MVC_Client.csproj|C:\\Users\\logeshwaranv\\Desktop\\ChapterEnd\\FinalProject\\Shoppe_MVC_Client\\Shoppe_MVC_Client\\models\\auth\\loginresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0BB73FE9-A5D8-442E-B572-7399EF9A69D1}|Shoppe_MVC_Client.csproj|solutionrelative:models\\auth\\loginresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0BB73FE9-A5D8-442E-B572-7399EF9A69D1}|Shoppe_MVC_Client.csproj|C:\\Users\\logeshwaranv\\Desktop\\ChapterEnd\\FinalProject\\Shoppe_MVC_Client\\Shoppe_MVC_Client\\models\\auth\\loginrequestdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0BB73FE9-A5D8-442E-B572-7399EF9A69D1}|Shoppe_MVC_Client.csproj|solutionrelative:models\\auth\\loginrequestdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0BB73FE9-A5D8-442E-B572-7399EF9A69D1}|Shoppe_MVC_Client.csproj|C:\\Users\\logeshwaranv\\Desktop\\ChapterEnd\\FinalProject\\Shoppe_MVC_Client\\Shoppe_MVC_Client\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{0BB73FE9-A5D8-442E-B572-7399EF9A69D1}|Shoppe_MVC_Client.csproj|solutionrelative:views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0BB73FE9-A5D8-442E-B572-7399EF9A69D1}|Shoppe_MVC_Client.csproj|C:\\Users\\logeshwaranv\\Desktop\\ChapterEnd\\FinalProject\\Shoppe_MVC_Client\\Shoppe_MVC_Client\\viewmodels\\homeviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0BB73FE9-A5D8-442E-B572-7399EF9A69D1}|Shoppe_MVC_Client.csproj|solutionrelative:viewmodels\\homeviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0BB73FE9-A5D8-442E-B572-7399EF9A69D1}|Shoppe_MVC_Client.csproj|C:\\Users\\logeshwaranv\\Desktop\\ChapterEnd\\FinalProject\\Shoppe_MVC_Client\\Shoppe_MVC_Client\\models\\homeproductdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0BB73FE9-A5D8-442E-B572-7399EF9A69D1}|Shoppe_MVC_Client.csproj|solutionrelative:models\\homeproductdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0BB73FE9-A5D8-442E-B572-7399EF9A69D1}|Shoppe_MVC_Client.csproj|C:\\Users\\logeshwaranv\\Desktop\\ChapterEnd\\FinalProject\\Shoppe_MVC_Client\\Shoppe_MVC_Client\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0BB73FE9-A5D8-442E-B572-7399EF9A69D1}|Shoppe_MVC_Client.csproj|solutionrelative:controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0BB73FE9-A5D8-442E-B572-7399EF9A69D1}|Shoppe_MVC_Client.csproj|C:\\Users\\logeshwaranv\\Desktop\\ChapterEnd\\FinalProject\\Shoppe_MVC_Client\\Shoppe_MVC_Client\\models\\auth\\forgotpasswordresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0BB73FE9-A5D8-442E-B572-7399EF9A69D1}|Shoppe_MVC_Client.csproj|solutionrelative:models\\auth\\forgotpasswordresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0BB73FE9-A5D8-442E-B572-7399EF9A69D1}|Shoppe_MVC_Client.csproj|C:\\Users\\logeshwaranv\\Desktop\\ChapterEnd\\FinalProject\\Shoppe_MVC_Client\\Shoppe_MVC_Client\\views\\auth\\forgotpassword.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{0BB73FE9-A5D8-442E-B572-7399EF9A69D1}|Shoppe_MVC_Client.csproj|solutionrelative:views\\auth\\forgotpassword.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0BB73FE9-A5D8-442E-B572-7399EF9A69D1}|Shoppe_MVC_Client.csproj|C:\\Users\\logeshwaranv\\Desktop\\ChapterEnd\\FinalProject\\Shoppe_MVC_Client\\Shoppe_MVC_Client\\models\\auth\\forgetpasswordrequestdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0BB73FE9-A5D8-442E-B572-7399EF9A69D1}|Shoppe_MVC_Client.csproj|solutionrelative:models\\auth\\forgetpasswordrequestdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0BB73FE9-A5D8-442E-B572-7399EF9A69D1}|Shoppe_MVC_Client.csproj|C:\\Users\\logeshwaranv\\Desktop\\ChapterEnd\\FinalProject\\Shoppe_MVC_Client\\Shoppe_MVC_Client\\app_start\\filterconfig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0BB73FE9-A5D8-442E-B572-7399EF9A69D1}|Shoppe_MVC_Client.csproj|solutionrelative:app_start\\filterconfig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0BB73FE9-A5D8-442E-B572-7399EF9A69D1}|Shoppe_MVC_Client.csproj|C:\\Users\\logeshwaranv\\Desktop\\ChapterEnd\\FinalProject\\Shoppe_MVC_Client\\Shoppe_MVC_Client\\views\\product\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{0BB73FE9-A5D8-442E-B572-7399EF9A69D1}|Shoppe_MVC_Client.csproj|solutionrelative:views\\product\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0BB73FE9-A5D8-442E-B572-7399EF9A69D1}|Shoppe_MVC_Client.csproj|C:\\Users\\logeshwaranv\\Desktop\\ChapterEnd\\FinalProject\\Shoppe_MVC_Client\\Shoppe_MVC_Client\\models\\dashboarddtos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0BB73FE9-A5D8-442E-B572-7399EF9A69D1}|Shoppe_MVC_Client.csproj|solutionrelative:models\\dashboarddtos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0BB73FE9-A5D8-442E-B572-7399EF9A69D1}|Shoppe_MVC_Client.csproj|C:\\Users\\logeshwaranv\\Desktop\\ChapterEnd\\FinalProject\\Shoppe_MVC_Client\\Shoppe_MVC_Client\\views\\customer\\dashboard.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{0BB73FE9-A5D8-442E-B572-7399EF9A69D1}|Shoppe_MVC_Client.csproj|solutionrelative:views\\customer\\dashboard.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0BB73FE9-A5D8-442E-B572-7399EF9A69D1}|Shoppe_MVC_Client.csproj|C:\\Users\\logeshwaranv\\Desktop\\ChapterEnd\\FinalProject\\Shoppe_MVC_Client\\Shoppe_MVC_Client\\views\\shared\\_loginrequiredmodal.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{0BB73FE9-A5D8-442E-B572-7399EF9A69D1}|Shoppe_MVC_Client.csproj|solutionrelative:views\\shared\\_loginrequiredmodal.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0BB73FE9-A5D8-442E-B572-7399EF9A69D1}|Shoppe_MVC_Client.csproj|C:\\Users\\logeshwaranv\\Desktop\\ChapterEnd\\FinalProject\\Shoppe_MVC_Client\\Shoppe_MVC_Client\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{0BB73FE9-A5D8-442E-B572-7399EF9A69D1}|Shoppe_MVC_Client.csproj|solutionrelative:views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0BB73FE9-A5D8-442E-B572-7399EF9A69D1}|Shoppe_MVC_Client.csproj|C:\\Users\\logeshwaranv\\Desktop\\ChapterEnd\\FinalProject\\Shoppe_MVC_Client\\Shoppe_MVC_Client\\views\\shared\\_navbar.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{0BB73FE9-A5D8-442E-B572-7399EF9A69D1}|Shoppe_MVC_Client.csproj|solutionrelative:views\\shared\\_navbar.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0BB73FE9-A5D8-442E-B572-7399EF9A69D1}|Shoppe_MVC_Client.csproj|C:\\Users\\logeshwaranv\\Desktop\\ChapterEnd\\FinalProject\\Shoppe_MVC_Client\\Shoppe_MVC_Client\\views\\retailer\\dashboard.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{0BB73FE9-A5D8-442E-B572-7399EF9A69D1}|Shoppe_MVC_Client.csproj|solutionrelative:views\\retailer\\dashboard.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0BB73FE9-A5D8-442E-B572-7399EF9A69D1}|Shoppe_MVC_Client.csproj|C:\\Users\\logeshwaranv\\Desktop\\ChapterEnd\\FinalProject\\Shoppe_MVC_Client\\Shoppe_MVC_Client\\views\\admin\\dashboard.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{0BB73FE9-A5D8-442E-B572-7399EF9A69D1}|Shoppe_MVC_Client.csproj|solutionrelative:views\\admin\\dashboard.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0BB73FE9-A5D8-442E-B572-7399EF9A69D1}|Shoppe_MVC_Client.csproj|C:\\Users\\logeshwaranv\\Desktop\\ChapterEnd\\FinalProject\\Shoppe_MVC_Client\\Shoppe_MVC_Client\\models\\auth\\customerregisterdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0BB73FE9-A5D8-442E-B572-7399EF9A69D1}|Shoppe_MVC_Client.csproj|solutionrelative:models\\auth\\customerregisterdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0BB73FE9-A5D8-442E-B572-7399EF9A69D1}|Shoppe_MVC_Client.csproj|C:\\Users\\logeshwaranv\\Desktop\\ChapterEnd\\FinalProject\\Shoppe_MVC_Client\\Shoppe_MVC_Client\\views\\auth\\customerregister.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{0BB73FE9-A5D8-442E-B572-7399EF9A69D1}|Shoppe_MVC_Client.csproj|solutionrelative:views\\auth\\customerregister.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0BB73FE9-A5D8-442E-B572-7399EF9A69D1}|Shoppe_MVC_Client.csproj|C:\\Users\\logeshwaranv\\Desktop\\ChapterEnd\\FinalProject\\Shoppe_MVC_Client\\Shoppe_MVC_Client\\views\\auth\\customerlogin.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{0BB73FE9-A5D8-442E-B572-7399EF9A69D1}|Shoppe_MVC_Client.csproj|solutionrelative:views\\auth\\customerlogin.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0BB73FE9-A5D8-442E-B572-7399EF9A69D1}|Shoppe_MVC_Client.csproj|C:\\Users\\logeshwaranv\\Desktop\\ChapterEnd\\FinalProject\\Shoppe_MVC_Client\\Shoppe_MVC_Client\\viewmodels\\customerdashboardvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0BB73FE9-A5D8-442E-B572-7399EF9A69D1}|Shoppe_MVC_Client.csproj|solutionrelative:viewmodels\\customerdashboardvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0BB73FE9-A5D8-442E-B572-7399EF9A69D1}|Shoppe_MVC_Client.csproj|C:\\Users\\logeshwaranv\\Desktop\\ChapterEnd\\FinalProject\\Shoppe_MVC_Client\\Shoppe_MVC_Client\\controllers\\customercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0BB73FE9-A5D8-442E-B572-7399EF9A69D1}|Shoppe_MVC_Client.csproj|solutionrelative:controllers\\customercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0BB73FE9-A5D8-442E-B572-7399EF9A69D1}|Shoppe_MVC_Client.csproj|C:\\Users\\logeshwaranv\\Desktop\\ChapterEnd\\FinalProject\\Shoppe_MVC_Client\\Shoppe_MVC_Client\\services\\customerapi.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0BB73FE9-A5D8-442E-B572-7399EF9A69D1}|Shoppe_MVC_Client.csproj|solutionrelative:services\\customerapi.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0BB73FE9-A5D8-442E-B572-7399EF9A69D1}|Shoppe_MVC_Client.csproj|C:\\Users\\logeshwaranv\\Desktop\\ChapterEnd\\FinalProject\\Shoppe_MVC_Client\\Shoppe_MVC_Client\\models\\comparedtos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0BB73FE9-A5D8-442E-B572-7399EF9A69D1}|Shoppe_MVC_Client.csproj|solutionrelative:models\\comparedtos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0BB73FE9-A5D8-442E-B572-7399EF9A69D1}|Shoppe_MVC_Client.csproj|C:\\Users\\logeshwaranv\\Desktop\\ChapterEnd\\FinalProject\\Shoppe_MVC_Client\\Shoppe_MVC_Client\\views\\customer\\compare.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{0BB73FE9-A5D8-442E-B572-7399EF9A69D1}|Shoppe_MVC_Client.csproj|solutionrelative:views\\customer\\compare.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0BB73FE9-A5D8-442E-B572-7399EF9A69D1}|Shoppe_MVC_Client.csproj|C:\\Users\\logeshwaranv\\Desktop\\ChapterEnd\\FinalProject\\Shoppe_MVC_Client\\Shoppe_MVC_Client\\models\\cartdtos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0BB73FE9-A5D8-442E-B572-7399EF9A69D1}|Shoppe_MVC_Client.csproj|solutionrelative:models\\cartdtos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0BB73FE9-A5D8-442E-B572-7399EF9A69D1}|Shoppe_MVC_Client.csproj|C:\\Users\\logeshwaranv\\Desktop\\ChapterEnd\\FinalProject\\Shoppe_MVC_Client\\Shoppe_MVC_Client\\views\\customer\\cart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{0BB73FE9-A5D8-442E-B572-7399EF9A69D1}|Shoppe_MVC_Client.csproj|solutionrelative:views\\customer\\cart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0BB73FE9-A5D8-442E-B572-7399EF9A69D1}|Shoppe_MVC_Client.csproj|C:\\Users\\logeshwaranv\\Desktop\\ChapterEnd\\FinalProject\\Shoppe_MVC_Client\\Shoppe_MVC_Client\\approvals\\orders\\filters\\authorizejwtattribute.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0BB73FE9-A5D8-442E-B572-7399EF9A69D1}|Shoppe_MVC_Client.csproj|solutionrelative:approvals\\orders\\filters\\authorizejwtattribute.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0BB73FE9-A5D8-442E-B572-7399EF9A69D1}|Shoppe_MVC_Client.csproj|C:\\Users\\logeshwaranv\\Desktop\\ChapterEnd\\FinalProject\\Shoppe_MVC_Client\\Shoppe_MVC_Client\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0BB73FE9-A5D8-442E-B572-7399EF9A69D1}|Shoppe_MVC_Client.csproj|solutionrelative:controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0BB73FE9-A5D8-442E-B572-7399EF9A69D1}|Shoppe_MVC_Client.csproj|C:\\Users\\logeshwaranv\\Desktop\\ChapterEnd\\FinalProject\\Shoppe_MVC_Client\\Shoppe_MVC_Client\\services\\authapi.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0BB73FE9-A5D8-442E-B572-7399EF9A69D1}|Shoppe_MVC_Client.csproj|solutionrelative:services\\authapi.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0BB73FE9-A5D8-442E-B572-7399EF9A69D1}|Shoppe_MVC_Client.csproj|C:\\Users\\logeshwaranv\\Desktop\\ChapterEnd\\FinalProject\\Shoppe_MVC_Client\\Shoppe_MVC_Client\\services\\apiclient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0BB73FE9-A5D8-442E-B572-7399EF9A69D1}|Shoppe_MVC_Client.csproj|solutionrelative:services\\apiclient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0BB73FE9-A5D8-442E-B572-7399EF9A69D1}|Shoppe_MVC_Client.csproj|C:\\Users\\logeshwaranv\\Desktop\\ChapterEnd\\FinalProject\\Shoppe_MVC_Client\\Shoppe_MVC_Client\\services\\adminstatsdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0BB73FE9-A5D8-442E-B572-7399EF9A69D1}|Shoppe_MVC_Client.csproj|solutionrelative:services\\adminstatsdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0BB73FE9-A5D8-442E-B572-7399EF9A69D1}|Shoppe_MVC_Client.csproj|C:\\Users\\logeshwaranv\\Desktop\\ChapterEnd\\FinalProject\\Shoppe_MVC_Client\\Shoppe_MVC_Client\\models\\auth\\adminregisterdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0BB73FE9-A5D8-442E-B572-7399EF9A69D1}|Shoppe_MVC_Client.csproj|solutionrelative:models\\auth\\adminregisterdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0BB73FE9-A5D8-442E-B572-7399EF9A69D1}|Shoppe_MVC_Client.csproj|C:\\Users\\logeshwaranv\\Desktop\\ChapterEnd\\FinalProject\\Shoppe_MVC_Client\\Shoppe_MVC_Client\\views\\auth\\adminregister.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{0BB73FE9-A5D8-442E-B572-7399EF9A69D1}|Shoppe_MVC_Client.csproj|solutionrelative:views\\auth\\adminregister.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0BB73FE9-A5D8-442E-B572-7399EF9A69D1}|Shoppe_MVC_Client.csproj|C:\\Users\\logeshwaranv\\Desktop\\ChapterEnd\\FinalProject\\Shoppe_MVC_Client\\Shoppe_MVC_Client\\services\\adminorderitemdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0BB73FE9-A5D8-442E-B572-7399EF9A69D1}|Shoppe_MVC_Client.csproj|solutionrelative:services\\adminorderitemdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0BB73FE9-A5D8-442E-B572-7399EF9A69D1}|Shoppe_MVC_Client.csproj|C:\\Users\\logeshwaranv\\Desktop\\ChapterEnd\\FinalProject\\Shoppe_MVC_Client\\Shoppe_MVC_Client\\services\\adminorderdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0BB73FE9-A5D8-442E-B572-7399EF9A69D1}|Shoppe_MVC_Client.csproj|solutionrelative:services\\adminorderdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0BB73FE9-A5D8-442E-B572-7399EF9A69D1}|Shoppe_MVC_Client.csproj|C:\\Users\\logeshwaranv\\Desktop\\ChapterEnd\\FinalProject\\Shoppe_MVC_Client\\Shoppe_MVC_Client\\services\\adminorderdetailsdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0BB73FE9-A5D8-442E-B572-7399EF9A69D1}|Shoppe_MVC_Client.csproj|solutionrelative:services\\adminorderdetailsdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0BB73FE9-A5D8-442E-B572-7399EF9A69D1}|Shoppe_MVC_Client.csproj|C:\\Users\\logeshwaranv\\Desktop\\ChapterEnd\\FinalProject\\Shoppe_MVC_Client\\Shoppe_MVC_Client\\services\\adminordercustomerdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0BB73FE9-A5D8-442E-B572-7399EF9A69D1}|Shoppe_MVC_Client.csproj|solutionrelative:services\\adminordercustomerdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0BB73FE9-A5D8-442E-B572-7399EF9A69D1}|Shoppe_MVC_Client.csproj|C:\\Users\\logeshwaranv\\Desktop\\ChapterEnd\\FinalProject\\Shoppe_MVC_Client\\Shoppe_MVC_Client\\views\\auth\\adminlogin.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{0BB73FE9-A5D8-442E-B572-7399EF9A69D1}|Shoppe_MVC_Client.csproj|solutionrelative:views\\auth\\adminlogin.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0BB73FE9-A5D8-442E-B572-7399EF9A69D1}|Shoppe_MVC_Client.csproj|C:\\Users\\logeshwaranv\\Desktop\\ChapterEnd\\FinalProject\\Shoppe_MVC_Client\\Shoppe_MVC_Client\\viewmodels\\admindashboardvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0BB73FE9-A5D8-442E-B572-7399EF9A69D1}|Shoppe_MVC_Client.csproj|solutionrelative:viewmodels\\admindashboardvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0BB73FE9-A5D8-442E-B572-7399EF9A69D1}|Shoppe_MVC_Client.csproj|C:\\Users\\logeshwaranv\\Desktop\\ChapterEnd\\FinalProject\\Shoppe_MVC_Client\\Shoppe_MVC_Client\\controllers\\admincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0BB73FE9-A5D8-442E-B572-7399EF9A69D1}|Shoppe_MVC_Client.csproj|solutionrelative:controllers\\admincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0BB73FE9-A5D8-442E-B572-7399EF9A69D1}|Shoppe_MVC_Client.csproj|C:\\Users\\logeshwaranv\\Desktop\\ChapterEnd\\FinalProject\\Shoppe_MVC_Client\\Shoppe_MVC_Client\\services\\adminapi.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0BB73FE9-A5D8-442E-B572-7399EF9A69D1}|Shoppe_MVC_Client.csproj|solutionrelative:services\\adminapi.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0BB73FE9-A5D8-442E-B572-7399EF9A69D1}|Shoppe_MVC_Client.csproj|C:\\Users\\logeshwaranv\\Desktop\\ChapterEnd\\FinalProject\\Shoppe_MVC_Client\\Shoppe_MVC_Client\\views\\retailer\\addproduct.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{0BB73FE9-A5D8-442E-B572-7399EF9A69D1}|Shoppe_MVC_Client.csproj|solutionrelative:views\\retailer\\addproduct.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0BB73FE9-A5D8-442E-B572-7399EF9A69D1}|Shoppe_MVC_Client.csproj|C:\\Users\\logeshwaranv\\Desktop\\ChapterEnd\\FinalProject\\Shoppe_MVC_Client\\Shoppe_MVC_Client\\models\\auth\\accountregisterdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0BB73FE9-A5D8-442E-B572-7399EF9A69D1}|Shoppe_MVC_Client.csproj|solutionrelative:models\\auth\\accountregisterdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 1,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedHeight": 200,
+          "SelectedChildIndex": 9,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\logeshwaranv\\Desktop\\ChapterEnd\\FinalProject\\Shoppe_MVC_Client\\Shoppe_MVC_Client\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "Views\\Home\\Index.cshtml",
+              "ToolTip": "C:\\Users\\logeshwaranv\\Desktop\\ChapterEnd\\FinalProject\\Shoppe_MVC_Client\\Shoppe_MVC_Client\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "Views\\Home\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAE0AAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-27T18:58:18.782Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "RouteConfig.cs",
+              "DocumentMoniker": "C:\\Users\\logeshwaranv\\Desktop\\ChapterEnd\\FinalProject\\Shoppe_MVC_Client\\Shoppe_MVC_Client\\App_Start\\RouteConfig.cs",
+              "RelativeDocumentMoniker": "App_Start\\RouteConfig.cs",
+              "ToolTip": "C:\\Users\\logeshwaranv\\Desktop\\ChapterEnd\\FinalProject\\Shoppe_MVC_Client\\Shoppe_MVC_Client\\App_Start\\RouteConfig.cs",
+              "RelativeToolTip": "App_Start\\RouteConfig.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-27T19:17:06.234Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Search.cshtml",
+              "DocumentMoniker": "C:\\Users\\logeshwaranv\\Desktop\\ChapterEnd\\FinalProject\\Shoppe_MVC_Client\\Shoppe_MVC_Client\\Views\\Home\\Search.cshtml",
+              "RelativeDocumentMoniker": "Views\\Home\\Search.cshtml",
+              "ToolTip": "C:\\Users\\logeshwaranv\\Desktop\\ChapterEnd\\FinalProject\\Shoppe_MVC_Client\\Shoppe_MVC_Client\\Views\\Home\\Search.cshtml",
+              "RelativeToolTip": "Views\\Home\\Search.cshtml",
+              "ViewState": "AgIAAIcAAAAAAAAAAAAAAJ8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-27T19:22:56.448Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Site.css",
+              "DocumentMoniker": "C:\\Users\\logeshwaranv\\Desktop\\ChapterEnd\\FinalProject\\Shoppe_MVC_Client\\Shoppe_MVC_Client\\Content\\Site.css",
+              "RelativeDocumentMoniker": "Content\\Site.css",
+              "ToolTip": "C:\\Users\\logeshwaranv\\Desktop\\ChapterEnd\\FinalProject\\Shoppe_MVC_Client\\Shoppe_MVC_Client\\Content\\Site.css",
+              "RelativeToolTip": "Content\\Site.css",
+              "ViewState": "AgIAAC0AAAAAAAAAAAAAAD8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2026-01-27T19:51:36.956Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Track.cshtml",
+              "DocumentMoniker": "C:\\Users\\logeshwaranv\\Desktop\\ChapterEnd\\FinalProject\\Shoppe_MVC_Client\\Shoppe_MVC_Client\\Views\\Customer\\Track.cshtml",
+              "RelativeDocumentMoniker": "Views\\Customer\\Track.cshtml",
+              "ToolTip": "C:\\Users\\logeshwaranv\\Desktop\\ChapterEnd\\FinalProject\\Shoppe_MVC_Client\\Shoppe_MVC_Client\\Views\\Customer\\Track.cshtml",
+              "RelativeToolTip": "Views\\Customer\\Track.cshtml",
+              "ViewState": "AgIAAB4AAAAAAAAAAAAAAC8AAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-27T21:31:11.273Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Web.config",
+              "DocumentMoniker": "C:\\Users\\logeshwaranv\\Desktop\\ChapterEnd\\FinalProject\\Shoppe_MVC_Client\\Shoppe_MVC_Client\\Web.config",
+              "RelativeDocumentMoniker": "Web.config",
+              "ToolTip": "C:\\Users\\logeshwaranv\\Desktop\\ChapterEnd\\FinalProject\\Shoppe_MVC_Client\\Shoppe_MVC_Client\\Web.config",
+              "RelativeToolTip": "Web.config",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
+              "WhenOpened": "2026-01-27T18:17:12.086Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Wishlist.cshtml",
+              "DocumentMoniker": "C:\\Users\\logeshwaranv\\Desktop\\ChapterEnd\\FinalProject\\Shoppe_MVC_Client\\Shoppe_MVC_Client\\Views\\Customer\\Wishlist.cshtml",
+              "RelativeDocumentMoniker": "Views\\Customer\\Wishlist.cshtml",
+              "ToolTip": "C:\\Users\\logeshwaranv\\Desktop\\ChapterEnd\\FinalProject\\Shoppe_MVC_Client\\Shoppe_MVC_Client\\Views\\Customer\\Wishlist.cshtml",
+              "RelativeToolTip": "Views\\Customer\\Wishlist.cshtml",
+              "ViewState": "AgIAADMAAAAAAAAAAAAAAFMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-27T19:38:22.054Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "WishlistDtos.cs",
+              "DocumentMoniker": "C:\\Users\\logeshwaranv\\Desktop\\ChapterEnd\\FinalProject\\Shoppe_MVC_Client\\Shoppe_MVC_Client\\Models\\WishlistDtos.cs",
+              "RelativeDocumentMoniker": "Models\\WishlistDtos.cs",
+              "ToolTip": "C:\\Users\\logeshwaranv\\Desktop\\ChapterEnd\\FinalProject\\Shoppe_MVC_Client\\Shoppe_MVC_Client\\Models\\WishlistDtos.cs",
+              "RelativeToolTip": "Models\\WishlistDtos.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAzAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-27T18:21:27.61Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "RoleSelect.cshtml",
+              "DocumentMoniker": "C:\\Users\\logeshwaranv\\Desktop\\ChapterEnd\\FinalProject\\Shoppe_MVC_Client\\Shoppe_MVC_Client\\Views\\Auth\\RoleSelect.cshtml",
+              "RelativeDocumentMoniker": "Views\\Auth\\RoleSelect.cshtml",
+              "ToolTip": "C:\\Users\\logeshwaranv\\Desktop\\ChapterEnd\\FinalProject\\Shoppe_MVC_Client\\Shoppe_MVC_Client\\Views\\Auth\\RoleSelect.cshtml",
+              "RelativeToolTip": "Views\\Auth\\RoleSelect.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAFwAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-27T19:07:02.568Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "RetailerRegisterDto.cs",
+              "DocumentMoniker": "C:\\Users\\logeshwaranv\\Desktop\\ChapterEnd\\FinalProject\\Shoppe_MVC_Client\\Shoppe_MVC_Client\\Models\\Auth\\RetailerRegisterDto.cs",
+              "RelativeDocumentMoniker": "Models\\Auth\\RetailerRegisterDto.cs",
+              "ToolTip": "C:\\Users\\logeshwaranv\\Desktop\\ChapterEnd\\FinalProject\\Shoppe_MVC_Client\\Shoppe_MVC_Client\\Models\\Auth\\RetailerRegisterDto.cs",
+              "RelativeToolTip": "Models\\Auth\\RetailerRegisterDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-27T19:55:22.261Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "RetailerRegister.cshtml",
+              "DocumentMoniker": "C:\\Users\\logeshwaranv\\Desktop\\ChapterEnd\\FinalProject\\Shoppe_MVC_Client\\Shoppe_MVC_Client\\Views\\Auth\\RetailerRegister.cshtml",
+              "RelativeDocumentMoniker": "Views\\Auth\\RetailerRegister.cshtml",
+              "ToolTip": "C:\\Users\\logeshwaranv\\Desktop\\ChapterEnd\\FinalProject\\Shoppe_MVC_Client\\Shoppe_MVC_Client\\Views\\Auth\\RetailerRegister.cshtml",
+              "RelativeToolTip": "Views\\Auth\\RetailerRegister.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAC0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-27T19:35:53.136Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "RetailerProfileDto.cs",
+              "DocumentMoniker": "C:\\Users\\logeshwaranv\\Desktop\\ChapterEnd\\FinalProject\\Shoppe_MVC_Client\\Shoppe_MVC_Client\\Services\\RetailerProfileDto.cs",
+              "RelativeDocumentMoniker": "Services\\RetailerProfileDto.cs",
+              "ToolTip": "C:\\Users\\logeshwaranv\\Desktop\\ChapterEnd\\FinalProject\\Shoppe_MVC_Client\\Shoppe_MVC_Client\\Services\\RetailerProfileDto.cs",
+              "RelativeToolTip": "Services\\RetailerProfileDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-27T19:41:31.506Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "RetailerProductDto.cs",
+              "DocumentMoniker": "C:\\Users\\logeshwaranv\\Desktop\\ChapterEnd\\FinalProject\\Shoppe_MVC_Client\\Shoppe_MVC_Client\\Services\\RetailerProductDto.cs",
+              "RelativeDocumentMoniker": "Services\\RetailerProductDto.cs",
+              "ToolTip": "C:\\Users\\logeshwaranv\\Desktop\\ChapterEnd\\FinalProject\\Shoppe_MVC_Client\\Shoppe_MVC_Client\\Services\\RetailerProductDto.cs",
+              "RelativeToolTip": "Services\\RetailerProductDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-27T19:42:03.482Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "RetailerLogin.cshtml",
+              "DocumentMoniker": "C:\\Users\\logeshwaranv\\Desktop\\ChapterEnd\\FinalProject\\Shoppe_MVC_Client\\Shoppe_MVC_Client\\Views\\Auth\\RetailerLogin.cshtml",
+              "RelativeDocumentMoniker": "Views\\Auth\\RetailerLogin.cshtml",
+              "ToolTip": "C:\\Users\\logeshwaranv\\Desktop\\ChapterEnd\\FinalProject\\Shoppe_MVC_Client\\Shoppe_MVC_Client\\Views\\Auth\\RetailerLogin.cshtml",
+              "RelativeToolTip": "Views\\Auth\\RetailerLogin.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-27T19:35:25.065Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "RetailerDashboardVM.cs",
+              "DocumentMoniker": "C:\\Users\\logeshwaranv\\Desktop\\ChapterEnd\\FinalProject\\Shoppe_MVC_Client\\Shoppe_MVC_Client\\ViewModels\\RetailerDashboardVM.cs",
+              "RelativeDocumentMoniker": "ViewModels\\RetailerDashboardVM.cs",
+              "ToolTip": "C:\\Users\\logeshwaranv\\Desktop\\ChapterEnd\\FinalProject\\Shoppe_MVC_Client\\Shoppe_MVC_Client\\ViewModels\\RetailerDashboardVM.cs",
+              "RelativeToolTip": "ViewModels\\RetailerDashboardVM.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-27T18:16:52.176Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "RetailerController.cs",
+              "DocumentMoniker": "C:\\Users\\logeshwaranv\\Desktop\\ChapterEnd\\FinalProject\\Shoppe_MVC_Client\\Shoppe_MVC_Client\\Controllers\\RetailerController.cs",
+              "RelativeDocumentMoniker": "Controllers\\RetailerController.cs",
+              "ToolTip": "C:\\Users\\logeshwaranv\\Desktop\\ChapterEnd\\FinalProject\\Shoppe_MVC_Client\\Shoppe_MVC_Client\\Controllers\\RetailerController.cs",
+              "RelativeToolTip": "Controllers\\RetailerController.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAmwDoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-27T18:10:59.201Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "RetailerApi.cs",
+              "DocumentMoniker": "C:\\Users\\logeshwaranv\\Desktop\\ChapterEnd\\FinalProject\\Shoppe_MVC_Client\\Shoppe_MVC_Client\\Services\\RetailerApi.cs",
+              "RelativeDocumentMoniker": "Services\\RetailerApi.cs",
+              "ToolTip": "C:\\Users\\logeshwaranv\\Desktop\\ChapterEnd\\FinalProject\\Shoppe_MVC_Client\\Shoppe_MVC_Client\\Services\\RetailerApi.cs",
+              "RelativeToolTip": "Services\\RetailerApi.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-27T18:23:18.211Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "ResetPasswordRequestDto.cs",
+              "DocumentMoniker": "C:\\Users\\logeshwaranv\\Desktop\\ChapterEnd\\FinalProject\\Shoppe_MVC_Client\\Shoppe_MVC_Client\\Models\\Auth\\ResetPasswordRequestDto.cs",
+              "RelativeDocumentMoniker": "Models\\Auth\\ResetPasswordRequestDto.cs",
+              "ToolTip": "C:\\Users\\logeshwaranv\\Desktop\\ChapterEnd\\FinalProject\\Shoppe_MVC_Client\\Shoppe_MVC_Client\\Models\\Auth\\ResetPasswordRequestDto.cs",
+              "RelativeToolTip": "Models\\Auth\\ResetPasswordRequestDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-27T21:55:56.212Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "ProductsApi.cs",
+              "DocumentMoniker": "C:\\Users\\logeshwaranv\\Desktop\\ChapterEnd\\FinalProject\\Shoppe_MVC_Client\\Shoppe_MVC_Client\\Services\\ProductsApi.cs",
+              "RelativeDocumentMoniker": "Services\\ProductsApi.cs",
+              "ToolTip": "C:\\Users\\logeshwaranv\\Desktop\\ChapterEnd\\FinalProject\\Shoppe_MVC_Client\\Shoppe_MVC_Client\\Services\\ProductsApi.cs",
+              "RelativeToolTip": "Services\\ProductsApi.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-28T07:05:54.159Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "ProductController.cs",
+              "DocumentMoniker": "C:\\Users\\logeshwaranv\\Desktop\\ChapterEnd\\FinalProject\\Shoppe_MVC_Client\\Shoppe_MVC_Client\\Controllers\\ProductController.cs",
+              "RelativeDocumentMoniker": "Controllers\\ProductController.cs",
+              "ToolTip": "C:\\Users\\logeshwaranv\\Desktop\\ChapterEnd\\FinalProject\\Shoppe_MVC_Client\\Shoppe_MVC_Client\\Controllers\\ProductController.cs",
+              "RelativeToolTip": "Controllers\\ProductController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-28T07:08:41.827Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "ProductAddRequest.cs",
+              "DocumentMoniker": "C:\\Users\\logeshwaranv\\Desktop\\ChapterEnd\\FinalProject\\Shoppe_MVC_Client\\Shoppe_MVC_Client\\Services\\ProductAddRequest.cs",
+              "RelativeDocumentMoniker": "Services\\ProductAddRequest.cs",
+              "ToolTip": "C:\\Users\\logeshwaranv\\Desktop\\ChapterEnd\\FinalProject\\Shoppe_MVC_Client\\Shoppe_MVC_Client\\Services\\ProductAddRequest.cs",
+              "RelativeToolTip": "Services\\ProductAddRequest.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-27T19:42:41.569Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "PendingRetailers.cshtml",
+              "DocumentMoniker": "C:\\Users\\logeshwaranv\\Desktop\\ChapterEnd\\FinalProject\\Shoppe_MVC_Client\\Shoppe_MVC_Client\\Views\\Admin\\PendingRetailers.cshtml",
+              "RelativeDocumentMoniker": "Views\\Admin\\PendingRetailers.cshtml",
+              "ToolTip": "C:\\Users\\logeshwaranv\\Desktop\\ChapterEnd\\FinalProject\\Shoppe_MVC_Client\\Shoppe_MVC_Client\\Views\\Admin\\PendingRetailers.cshtml",
+              "RelativeToolTip": "Views\\Admin\\PendingRetailers.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB0AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-27T19:13:37.94Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "PendingRetailerDto.cs",
+              "DocumentMoniker": "C:\\Users\\logeshwaranv\\Desktop\\ChapterEnd\\FinalProject\\Shoppe_MVC_Client\\Shoppe_MVC_Client\\Services\\PendingRetailerDto.cs",
+              "RelativeDocumentMoniker": "Services\\PendingRetailerDto.cs",
+              "ToolTip": "C:\\Users\\logeshwaranv\\Desktop\\ChapterEnd\\FinalProject\\Shoppe_MVC_Client\\Shoppe_MVC_Client\\Services\\PendingRetailerDto.cs",
+              "RelativeToolTip": "Services\\PendingRetailerDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-27T19:45:54.655Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "PendingProducts.cshtml",
+              "DocumentMoniker": "C:\\Users\\logeshwaranv\\Desktop\\ChapterEnd\\FinalProject\\Shoppe_MVC_Client\\Shoppe_MVC_Client\\Views\\Admin\\PendingProducts.cshtml",
+              "RelativeDocumentMoniker": "Views\\Admin\\PendingProducts.cshtml",
+              "ToolTip": "C:\\Users\\logeshwaranv\\Desktop\\ChapterEnd\\FinalProject\\Shoppe_MVC_Client\\Shoppe_MVC_Client\\Views\\Admin\\PendingProducts.cshtml",
+              "RelativeToolTip": "Views\\Admin\\PendingProducts.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAC4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-27T19:13:55.123Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "PendingProductDto.cs",
+              "DocumentMoniker": "C:\\Users\\logeshwaranv\\Desktop\\ChapterEnd\\FinalProject\\Shoppe_MVC_Client\\Shoppe_MVC_Client\\Services\\PendingProductDto.cs",
+              "RelativeDocumentMoniker": "Services\\PendingProductDto.cs",
+              "ToolTip": "C:\\Users\\logeshwaranv\\Desktop\\ChapterEnd\\FinalProject\\Shoppe_MVC_Client\\Shoppe_MVC_Client\\Services\\PendingProductDto.cs",
+              "RelativeToolTip": "Services\\PendingProductDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-27T19:46:11.685Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "Orders.cshtml",
+              "DocumentMoniker": "C:\\Users\\logeshwaranv\\Desktop\\ChapterEnd\\FinalProject\\Shoppe_MVC_Client\\Shoppe_MVC_Client\\Views\\Customer\\Orders.cshtml",
+              "RelativeDocumentMoniker": "Views\\Customer\\Orders.cshtml",
+              "ToolTip": "C:\\Users\\logeshwaranv\\Desktop\\ChapterEnd\\FinalProject\\Shoppe_MVC_Client\\Shoppe_MVC_Client\\Views\\Customer\\Orders.cshtml",
+              "RelativeToolTip": "Views\\Customer\\Orders.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACUAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-27T19:37:46.539Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "Orders.cshtml",
+              "DocumentMoniker": "C:\\Users\\logeshwaranv\\Desktop\\ChapterEnd\\FinalProject\\Shoppe_MVC_Client\\Shoppe_MVC_Client\\Views\\Admin\\Orders.cshtml",
+              "RelativeDocumentMoniker": "Views\\Admin\\Orders.cshtml",
+              "ToolTip": "C:\\Users\\logeshwaranv\\Desktop\\ChapterEnd\\FinalProject\\Shoppe_MVC_Client\\Shoppe_MVC_Client\\Views\\Admin\\Orders.cshtml",
+              "RelativeToolTip": "Views\\Admin\\Orders.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB0AAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-27T19:14:06.352Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "OrderDtos.cs",
+              "DocumentMoniker": "C:\\Users\\logeshwaranv\\Desktop\\ChapterEnd\\FinalProject\\Shoppe_MVC_Client\\Shoppe_MVC_Client\\Models\\OrderDtos.cs",
+              "RelativeDocumentMoniker": "Models\\OrderDtos.cs",
+              "ToolTip": "C:\\Users\\logeshwaranv\\Desktop\\ChapterEnd\\FinalProject\\Shoppe_MVC_Client\\Shoppe_MVC_Client\\Models\\OrderDtos.cs",
+              "RelativeToolTip": "Models\\OrderDtos.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-27T18:21:48.334Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "OrderDetails.cshtml",
+              "DocumentMoniker": "C:\\Users\\logeshwaranv\\Desktop\\ChapterEnd\\FinalProject\\Shoppe_MVC_Client\\Shoppe_MVC_Client\\Views\\Admin\\OrderDetails.cshtml",
+              "RelativeDocumentMoniker": "Views\\Admin\\OrderDetails.cshtml",
+              "ToolTip": "C:\\Users\\logeshwaranv\\Desktop\\ChapterEnd\\FinalProject\\Shoppe_MVC_Client\\Shoppe_MVC_Client\\Views\\Admin\\OrderDetails.cshtml",
+              "RelativeToolTip": "Views\\Admin\\OrderDetails.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAD4AAABcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-27T19:50:58.356Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "MyProducts.cshtml",
+              "DocumentMoniker": "C:\\Users\\logeshwaranv\\Desktop\\ChapterEnd\\FinalProject\\Shoppe_MVC_Client\\Shoppe_MVC_Client\\Views\\Retailer\\MyProducts.cshtml",
+              "RelativeDocumentMoniker": "Views\\Retailer\\MyProducts.cshtml",
+              "ToolTip": "C:\\Users\\logeshwaranv\\Desktop\\ChapterEnd\\FinalProject\\Shoppe_MVC_Client\\Shoppe_MVC_Client\\Views\\Retailer\\MyProducts.cshtml",
+              "RelativeToolTip": "Views\\Retailer\\MyProducts.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAC0AAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-27T19:11:37.921Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "LoginResponseDto.cs",
+              "DocumentMoniker": "C:\\Users\\logeshwaranv\\Desktop\\ChapterEnd\\FinalProject\\Shoppe_MVC_Client\\Shoppe_MVC_Client\\Models\\Auth\\LoginResponseDto.cs",
+              "RelativeDocumentMoniker": "Models\\Auth\\LoginResponseDto.cs",
+              "ToolTip": "C:\\Users\\logeshwaranv\\Desktop\\ChapterEnd\\FinalProject\\Shoppe_MVC_Client\\Shoppe_MVC_Client\\Models\\Auth\\LoginResponseDto.cs",
+              "RelativeToolTip": "Models\\Auth\\LoginResponseDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-27T18:21:00.45Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "LoginRequestDto.cs",
+              "DocumentMoniker": "C:\\Users\\logeshwaranv\\Desktop\\ChapterEnd\\FinalProject\\Shoppe_MVC_Client\\Shoppe_MVC_Client\\Models\\Auth\\LoginRequestDto.cs",
+              "RelativeDocumentMoniker": "Models\\Auth\\LoginRequestDto.cs",
+              "ToolTip": "C:\\Users\\logeshwaranv\\Desktop\\ChapterEnd\\FinalProject\\Shoppe_MVC_Client\\Shoppe_MVC_Client\\Models\\Auth\\LoginRequestDto.cs",
+              "RelativeToolTip": "Models\\Auth\\LoginRequestDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-27T18:20:51.625Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "HomeViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\logeshwaranv\\Desktop\\ChapterEnd\\FinalProject\\Shoppe_MVC_Client\\Shoppe_MVC_Client\\ViewModels\\HomeViewModel.cs",
+              "RelativeDocumentMoniker": "ViewModels\\HomeViewModel.cs",
+              "ToolTip": "C:\\Users\\logeshwaranv\\Desktop\\ChapterEnd\\FinalProject\\Shoppe_MVC_Client\\Shoppe_MVC_Client\\ViewModels\\HomeViewModel.cs",
+              "RelativeToolTip": "ViewModels\\HomeViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-27T18:16:33.886Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "HomeProductDto.cs",
+              "DocumentMoniker": "C:\\Users\\logeshwaranv\\Desktop\\ChapterEnd\\FinalProject\\Shoppe_MVC_Client\\Shoppe_MVC_Client\\Models\\HomeProductDto.cs",
+              "RelativeDocumentMoniker": "Models\\HomeProductDto.cs",
+              "ToolTip": "C:\\Users\\logeshwaranv\\Desktop\\ChapterEnd\\FinalProject\\Shoppe_MVC_Client\\Shoppe_MVC_Client\\Models\\HomeProductDto.cs",
+              "RelativeToolTip": "Models\\HomeProductDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-27T18:21:10.238Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "C:\\Users\\logeshwaranv\\Desktop\\ChapterEnd\\FinalProject\\Shoppe_MVC_Client\\Shoppe_MVC_Client\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "Controllers\\HomeController.cs",
+              "ToolTip": "C:\\Users\\logeshwaranv\\Desktop\\ChapterEnd\\FinalProject\\Shoppe_MVC_Client\\Shoppe_MVC_Client\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "Controllers\\HomeController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAEEAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-27T18:52:10.998Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "ForgotPasswordResponseDto.cs",
+              "DocumentMoniker": "C:\\Users\\logeshwaranv\\Desktop\\ChapterEnd\\FinalProject\\Shoppe_MVC_Client\\Shoppe_MVC_Client\\Models\\Auth\\ForgotPasswordResponseDto.cs",
+              "RelativeDocumentMoniker": "Models\\Auth\\ForgotPasswordResponseDto.cs",
+              "ToolTip": "C:\\Users\\logeshwaranv\\Desktop\\ChapterEnd\\FinalProject\\Shoppe_MVC_Client\\Shoppe_MVC_Client\\Models\\Auth\\ForgotPasswordResponseDto.cs",
+              "RelativeToolTip": "Models\\Auth\\ForgotPasswordResponseDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-28T11:16:06.468Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "ForgotPassword.cshtml",
+              "DocumentMoniker": "C:\\Users\\logeshwaranv\\Desktop\\ChapterEnd\\FinalProject\\Shoppe_MVC_Client\\Shoppe_MVC_Client\\Views\\Auth\\ForgotPassword.cshtml",
+              "RelativeDocumentMoniker": "Views\\Auth\\ForgotPassword.cshtml",
+              "ToolTip": "C:\\Users\\logeshwaranv\\Desktop\\ChapterEnd\\FinalProject\\Shoppe_MVC_Client\\Shoppe_MVC_Client\\Views\\Auth\\ForgotPassword.cshtml",
+              "RelativeToolTip": "Views\\Auth\\ForgotPassword.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAG4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-28T11:18:33.264Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "ForgetPasswordRequestDto.cs",
+              "DocumentMoniker": "C:\\Users\\logeshwaranv\\Desktop\\ChapterEnd\\FinalProject\\Shoppe_MVC_Client\\Shoppe_MVC_Client\\Models\\Auth\\ForgetPasswordRequestDto.cs",
+              "RelativeDocumentMoniker": "Models\\Auth\\ForgetPasswordRequestDto.cs",
+              "ToolTip": "C:\\Users\\logeshwaranv\\Desktop\\ChapterEnd\\FinalProject\\Shoppe_MVC_Client\\Shoppe_MVC_Client\\Models\\Auth\\ForgetPasswordRequestDto.cs",
+              "RelativeToolTip": "Models\\Auth\\ForgetPasswordRequestDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-27T21:55:33.45Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "FilterConfig.cs",
+              "DocumentMoniker": "C:\\Users\\logeshwaranv\\Desktop\\ChapterEnd\\FinalProject\\Shoppe_MVC_Client\\Shoppe_MVC_Client\\App_Start\\FilterConfig.cs",
+              "RelativeDocumentMoniker": "App_Start\\FilterConfig.cs",
+              "ToolTip": "C:\\Users\\logeshwaranv\\Desktop\\ChapterEnd\\FinalProject\\Shoppe_MVC_Client\\Shoppe_MVC_Client\\App_Start\\FilterConfig.cs",
+              "RelativeToolTip": "App_Start\\FilterConfig.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-27T19:17:04.246Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "Details.cshtml",
+              "DocumentMoniker": "C:\\Users\\logeshwaranv\\Desktop\\ChapterEnd\\FinalProject\\Shoppe_MVC_Client\\Shoppe_MVC_Client\\Views\\Product\\Details.cshtml",
+              "RelativeDocumentMoniker": "Views\\Product\\Details.cshtml",
+              "ToolTip": "C:\\Users\\logeshwaranv\\Desktop\\ChapterEnd\\FinalProject\\Shoppe_MVC_Client\\Shoppe_MVC_Client\\Views\\Product\\Details.cshtml",
+              "RelativeToolTip": "Views\\Product\\Details.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAEEAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-28T07:10:35.752Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "DashboardDtos.cs",
+              "DocumentMoniker": "C:\\Users\\logeshwaranv\\Desktop\\ChapterEnd\\FinalProject\\Shoppe_MVC_Client\\Shoppe_MVC_Client\\Models\\DashboardDtos.cs",
+              "RelativeDocumentMoniker": "Models\\DashboardDtos.cs",
+              "ToolTip": "C:\\Users\\logeshwaranv\\Desktop\\ChapterEnd\\FinalProject\\Shoppe_MVC_Client\\Shoppe_MVC_Client\\Models\\DashboardDtos.cs",
+              "RelativeToolTip": "Models\\DashboardDtos.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABMAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-27T18:21:56.896Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 41,
+              "Title": "Dashboard.cshtml",
+              "DocumentMoniker": "C:\\Users\\logeshwaranv\\Desktop\\ChapterEnd\\FinalProject\\Shoppe_MVC_Client\\Shoppe_MVC_Client\\Views\\Customer\\Dashboard.cshtml",
+              "RelativeDocumentMoniker": "Views\\Customer\\Dashboard.cshtml",
+              "ToolTip": "C:\\Users\\logeshwaranv\\Desktop\\ChapterEnd\\FinalProject\\Shoppe_MVC_Client\\Shoppe_MVC_Client\\Views\\Customer\\Dashboard.cshtml",
+              "RelativeToolTip": "Views\\Customer\\Dashboard.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-27T19:09:00.903Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 42,
+              "Title": "_LoginRequiredModal.cshtml",
+              "DocumentMoniker": "C:\\Users\\logeshwaranv\\Desktop\\ChapterEnd\\FinalProject\\Shoppe_MVC_Client\\Shoppe_MVC_Client\\Views\\Shared\\_LoginRequiredModal.cshtml",
+              "RelativeDocumentMoniker": "Views\\Shared\\_LoginRequiredModal.cshtml",
+              "ToolTip": "C:\\Users\\logeshwaranv\\Desktop\\ChapterEnd\\FinalProject\\Shoppe_MVC_Client\\Shoppe_MVC_Client\\Views\\Shared\\_LoginRequiredModal.cshtml",
+              "RelativeToolTip": "Views\\Shared\\_LoginRequiredModal.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAABIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-27T18:57:54.019Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 43,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\logeshwaranv\\Desktop\\ChapterEnd\\FinalProject\\Shoppe_MVC_Client\\Shoppe_MVC_Client\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\logeshwaranv\\Desktop\\ChapterEnd\\FinalProject\\Shoppe_MVC_Client\\Shoppe_MVC_Client\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAABIAAAAAAAAAAAAAABgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-27T18:54:10.84Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 44,
+              "Title": "_Navbar.cshtml",
+              "DocumentMoniker": "C:\\Users\\logeshwaranv\\Desktop\\ChapterEnd\\FinalProject\\Shoppe_MVC_Client\\Shoppe_MVC_Client\\Views\\Shared\\_Navbar.cshtml",
+              "RelativeDocumentMoniker": "Views\\Shared\\_Navbar.cshtml",
+              "ToolTip": "C:\\Users\\logeshwaranv\\Desktop\\ChapterEnd\\FinalProject\\Shoppe_MVC_Client\\Shoppe_MVC_Client\\Views\\Shared\\_Navbar.cshtml",
+              "RelativeToolTip": "Views\\Shared\\_Navbar.cshtml",
+              "ViewState": "AgIAAHUAAAAAAAAAAAAAAA8AAAADAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-27T18:57:05.182Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 45,
+              "Title": "Dashboard.cshtml",
+              "DocumentMoniker": "C:\\Users\\logeshwaranv\\Desktop\\ChapterEnd\\FinalProject\\Shoppe_MVC_Client\\Shoppe_MVC_Client\\Views\\Retailer\\Dashboard.cshtml",
+              "RelativeDocumentMoniker": "Views\\Retailer\\Dashboard.cshtml",
+              "ToolTip": "C:\\Users\\logeshwaranv\\Desktop\\ChapterEnd\\FinalProject\\Shoppe_MVC_Client\\Shoppe_MVC_Client\\Views\\Retailer\\Dashboard.cshtml",
+              "RelativeToolTip": "Views\\Retailer\\Dashboard.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-27T19:11:21.532Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 46,
+              "Title": "Dashboard.cshtml",
+              "DocumentMoniker": "C:\\Users\\logeshwaranv\\Desktop\\ChapterEnd\\FinalProject\\Shoppe_MVC_Client\\Shoppe_MVC_Client\\Views\\Admin\\Dashboard.cshtml",
+              "RelativeDocumentMoniker": "Views\\Admin\\Dashboard.cshtml",
+              "ToolTip": "C:\\Users\\logeshwaranv\\Desktop\\ChapterEnd\\FinalProject\\Shoppe_MVC_Client\\Shoppe_MVC_Client\\Views\\Admin\\Dashboard.cshtml",
+              "RelativeToolTip": "Views\\Admin\\Dashboard.cshtml",
+              "ViewState": "AgIAAJwAAAAAAAAAAAAAAFIAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-27T19:13:24.386Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 47,
+              "Title": "CustomerRegisterDto.cs",
+              "DocumentMoniker": "C:\\Users\\logeshwaranv\\Desktop\\ChapterEnd\\FinalProject\\Shoppe_MVC_Client\\Shoppe_MVC_Client\\Models\\Auth\\CustomerRegisterDto.cs",
+              "RelativeDocumentMoniker": "Models\\Auth\\CustomerRegisterDto.cs",
+              "ToolTip": "C:\\Users\\logeshwaranv\\Desktop\\ChapterEnd\\FinalProject\\Shoppe_MVC_Client\\Shoppe_MVC_Client\\Models\\Auth\\CustomerRegisterDto.cs",
+              "RelativeToolTip": "Models\\Auth\\CustomerRegisterDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-27T19:34:46.874Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 48,
+              "Title": "CustomerRegister.cshtml",
+              "DocumentMoniker": "C:\\Users\\logeshwaranv\\Desktop\\ChapterEnd\\FinalProject\\Shoppe_MVC_Client\\Shoppe_MVC_Client\\Views\\Auth\\CustomerRegister.cshtml",
+              "RelativeDocumentMoniker": "Views\\Auth\\CustomerRegister.cshtml",
+              "ToolTip": "C:\\Users\\logeshwaranv\\Desktop\\ChapterEnd\\FinalProject\\Shoppe_MVC_Client\\Shoppe_MVC_Client\\Views\\Auth\\CustomerRegister.cshtml",
+              "RelativeToolTip": "Views\\Auth\\CustomerRegister.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-27T20:28:58.992Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 49,
+              "Title": "CustomerLogin.cshtml",
+              "DocumentMoniker": "C:\\Users\\logeshwaranv\\Desktop\\ChapterEnd\\FinalProject\\Shoppe_MVC_Client\\Shoppe_MVC_Client\\Views\\Auth\\CustomerLogin.cshtml",
+              "RelativeDocumentMoniker": "Views\\Auth\\CustomerLogin.cshtml",
+              "ToolTip": "C:\\Users\\logeshwaranv\\Desktop\\ChapterEnd\\FinalProject\\Shoppe_MVC_Client\\Shoppe_MVC_Client\\Views\\Auth\\CustomerLogin.cshtml",
+              "RelativeToolTip": "Views\\Auth\\CustomerLogin.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-27T19:23:58.881Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 50,
+              "Title": "CustomerDashboardVM.cs",
+              "DocumentMoniker": "C:\\Users\\logeshwaranv\\Desktop\\ChapterEnd\\FinalProject\\Shoppe_MVC_Client\\Shoppe_MVC_Client\\ViewModels\\CustomerDashboardVM.cs",
+              "RelativeDocumentMoniker": "ViewModels\\CustomerDashboardVM.cs",
+              "ToolTip": "C:\\Users\\logeshwaranv\\Desktop\\ChapterEnd\\FinalProject\\Shoppe_MVC_Client\\Shoppe_MVC_Client\\ViewModels\\CustomerDashboardVM.cs",
+              "RelativeToolTip": "ViewModels\\CustomerDashboardVM.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-27T18:16:43.397Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 51,
+              "Title": "CustomerController.cs",
+              "DocumentMoniker": "C:\\Users\\logeshwaranv\\Desktop\\ChapterEnd\\FinalProject\\Shoppe_MVC_Client\\Shoppe_MVC_Client\\Controllers\\CustomerController.cs",
+              "RelativeDocumentMoniker": "Controllers\\CustomerController.cs",
+              "ToolTip": "C:\\Users\\logeshwaranv\\Desktop\\ChapterEnd\\FinalProject\\Shoppe_MVC_Client\\Shoppe_MVC_Client\\Controllers\\CustomerController.cs",
+              "RelativeToolTip": "Controllers\\CustomerController.cs",
+              "ViewState": "AgIAAGYAAAAAAAAAAAAmwMQAAABMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-27T18:10:47.272Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 52,
+              "Title": "CustomerApi.cs",
+              "DocumentMoniker": "C:\\Users\\logeshwaranv\\Desktop\\ChapterEnd\\FinalProject\\Shoppe_MVC_Client\\Shoppe_MVC_Client\\Services\\CustomerApi.cs",
+              "RelativeDocumentMoniker": "Services\\CustomerApi.cs",
+              "ToolTip": "C:\\Users\\logeshwaranv\\Desktop\\ChapterEnd\\FinalProject\\Shoppe_MVC_Client\\Shoppe_MVC_Client\\Services\\CustomerApi.cs",
+              "RelativeToolTip": "Services\\CustomerApi.cs",
+              "ViewState": "AgIAAGQAAAAAAAAAAAAUwAkAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-27T18:23:11.223Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 53,
+              "Title": "CompareDtos.cs",
+              "DocumentMoniker": "C:\\Users\\logeshwaranv\\Desktop\\ChapterEnd\\FinalProject\\Shoppe_MVC_Client\\Shoppe_MVC_Client\\Models\\CompareDtos.cs",
+              "RelativeDocumentMoniker": "Models\\CompareDtos.cs",
+              "ToolTip": "C:\\Users\\logeshwaranv\\Desktop\\ChapterEnd\\FinalProject\\Shoppe_MVC_Client\\Shoppe_MVC_Client\\Models\\CompareDtos.cs",
+              "RelativeToolTip": "Models\\CompareDtos.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-27T18:21:34.795Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 54,
+              "Title": "Compare.cshtml",
+              "DocumentMoniker": "C:\\Users\\logeshwaranv\\Desktop\\ChapterEnd\\FinalProject\\Shoppe_MVC_Client\\Shoppe_MVC_Client\\Views\\Customer\\Compare.cshtml",
+              "RelativeDocumentMoniker": "Views\\Customer\\Compare.cshtml",
+              "ToolTip": "C:\\Users\\logeshwaranv\\Desktop\\ChapterEnd\\FinalProject\\Shoppe_MVC_Client\\Shoppe_MVC_Client\\Views\\Customer\\Compare.cshtml",
+              "RelativeToolTip": "Views\\Customer\\Compare.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAE4AAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-27T19:38:41.351Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 55,
+              "Title": "CartDtos.cs",
+              "DocumentMoniker": "C:\\Users\\logeshwaranv\\Desktop\\ChapterEnd\\FinalProject\\Shoppe_MVC_Client\\Shoppe_MVC_Client\\Models\\CartDtos.cs",
+              "RelativeDocumentMoniker": "Models\\CartDtos.cs",
+              "ToolTip": "C:\\Users\\logeshwaranv\\Desktop\\ChapterEnd\\FinalProject\\Shoppe_MVC_Client\\Shoppe_MVC_Client\\Models\\CartDtos.cs",
+              "RelativeToolTip": "Models\\CartDtos.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-27T18:21:19.345Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 56,
+              "Title": "Cart.cshtml",
+              "DocumentMoniker": "C:\\Users\\logeshwaranv\\Desktop\\ChapterEnd\\FinalProject\\Shoppe_MVC_Client\\Shoppe_MVC_Client\\Views\\Customer\\Cart.cshtml",
+              "RelativeDocumentMoniker": "Views\\Customer\\Cart.cshtml",
+              "ToolTip": "C:\\Users\\logeshwaranv\\Desktop\\ChapterEnd\\FinalProject\\Shoppe_MVC_Client\\Shoppe_MVC_Client\\Views\\Customer\\Cart.cshtml",
+              "RelativeToolTip": "Views\\Customer\\Cart.cshtml",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAkwB8AAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-27T19:39:06.012Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 57,
+              "Title": "AuthorizeJwtAttribute.cs",
+              "DocumentMoniker": "C:\\Users\\logeshwaranv\\Desktop\\ChapterEnd\\FinalProject\\Shoppe_MVC_Client\\Shoppe_MVC_Client\\Approvals\\Orders\\Filters\\AuthorizeJwtAttribute.cs",
+              "RelativeDocumentMoniker": "Approvals\\Orders\\Filters\\AuthorizeJwtAttribute.cs",
+              "ToolTip": "C:\\Users\\logeshwaranv\\Desktop\\ChapterEnd\\FinalProject\\Shoppe_MVC_Client\\Shoppe_MVC_Client\\Approvals\\Orders\\Filters\\AuthorizeJwtAttribute.cs",
+              "RelativeToolTip": "Approvals\\Orders\\Filters\\AuthorizeJwtAttribute.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAgwBUAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-27T18:12:31.11Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 58,
+              "Title": "AuthController.cs",
+              "DocumentMoniker": "C:\\Users\\logeshwaranv\\Desktop\\ChapterEnd\\FinalProject\\Shoppe_MVC_Client\\Shoppe_MVC_Client\\Controllers\\AuthController.cs",
+              "RelativeDocumentMoniker": "Controllers\\AuthController.cs",
+              "ToolTip": "C:\\Users\\logeshwaranv\\Desktop\\ChapterEnd\\FinalProject\\Shoppe_MVC_Client\\Shoppe_MVC_Client\\Controllers\\AuthController.cs",
+              "RelativeToolTip": "Controllers\\AuthController.cs",
+              "ViewState": "AgIAANsAAAAAAAAAAAAgwHQAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-27T18:10:34.938Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 59,
+              "Title": "AuthApi.cs",
+              "DocumentMoniker": "C:\\Users\\logeshwaranv\\Desktop\\ChapterEnd\\FinalProject\\Shoppe_MVC_Client\\Shoppe_MVC_Client\\Services\\AuthApi.cs",
+              "RelativeDocumentMoniker": "Services\\AuthApi.cs",
+              "ToolTip": "C:\\Users\\logeshwaranv\\Desktop\\ChapterEnd\\FinalProject\\Shoppe_MVC_Client\\Shoppe_MVC_Client\\Services\\AuthApi.cs",
+              "RelativeToolTip": "Services\\AuthApi.cs",
+              "ViewState": "AgIAAC4AAAAAAAAAAAAcwDYAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-27T18:22:44.216Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 60,
+              "Title": "ApiClient.cs",
+              "DocumentMoniker": "C:\\Users\\logeshwaranv\\Desktop\\ChapterEnd\\FinalProject\\Shoppe_MVC_Client\\Shoppe_MVC_Client\\Services\\ApiClient.cs",
+              "RelativeDocumentMoniker": "Services\\ApiClient.cs",
+              "ToolTip": "C:\\Users\\logeshwaranv\\Desktop\\ChapterEnd\\FinalProject\\Shoppe_MVC_Client\\Shoppe_MVC_Client\\Services\\ApiClient.cs",
+              "RelativeToolTip": "Services\\ApiClient.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACoAAABBAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-27T18:15:03.13Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 61,
+              "Title": "AdminStatsDto.cs",
+              "DocumentMoniker": "C:\\Users\\logeshwaranv\\Desktop\\ChapterEnd\\FinalProject\\Shoppe_MVC_Client\\Shoppe_MVC_Client\\Services\\AdminStatsDto.cs",
+              "RelativeDocumentMoniker": "Services\\AdminStatsDto.cs",
+              "ToolTip": "C:\\Users\\logeshwaranv\\Desktop\\ChapterEnd\\FinalProject\\Shoppe_MVC_Client\\Shoppe_MVC_Client\\Services\\AdminStatsDto.cs",
+              "RelativeToolTip": "Services\\AdminStatsDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-27T19:44:58.172Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 62,
+              "Title": "AdminRegisterDto.cs",
+              "DocumentMoniker": "C:\\Users\\logeshwaranv\\Desktop\\ChapterEnd\\FinalProject\\Shoppe_MVC_Client\\Shoppe_MVC_Client\\Models\\Auth\\AdminRegisterDto.cs",
+              "RelativeDocumentMoniker": "Models\\Auth\\AdminRegisterDto.cs",
+              "ToolTip": "C:\\Users\\logeshwaranv\\Desktop\\ChapterEnd\\FinalProject\\Shoppe_MVC_Client\\Shoppe_MVC_Client\\Models\\Auth\\AdminRegisterDto.cs",
+              "RelativeToolTip": "Models\\Auth\\AdminRegisterDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-27T19:55:08.227Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 63,
+              "Title": "AdminRegister.cshtml",
+              "DocumentMoniker": "C:\\Users\\logeshwaranv\\Desktop\\ChapterEnd\\FinalProject\\Shoppe_MVC_Client\\Shoppe_MVC_Client\\Views\\Auth\\AdminRegister.cshtml",
+              "RelativeDocumentMoniker": "Views\\Auth\\AdminRegister.cshtml",
+              "ToolTip": "C:\\Users\\logeshwaranv\\Desktop\\ChapterEnd\\FinalProject\\Shoppe_MVC_Client\\Shoppe_MVC_Client\\Views\\Auth\\AdminRegister.cshtml",
+              "RelativeToolTip": "Views\\Auth\\AdminRegister.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-27T22:29:14.595Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 64,
+              "Title": "AdminOrderItemDto.cs",
+              "DocumentMoniker": "C:\\Users\\logeshwaranv\\Desktop\\ChapterEnd\\FinalProject\\Shoppe_MVC_Client\\Shoppe_MVC_Client\\Services\\AdminOrderItemDto.cs",
+              "RelativeDocumentMoniker": "Services\\AdminOrderItemDto.cs",
+              "ToolTip": "C:\\Users\\logeshwaranv\\Desktop\\ChapterEnd\\FinalProject\\Shoppe_MVC_Client\\Shoppe_MVC_Client\\Services\\AdminOrderItemDto.cs",
+              "RelativeToolTip": "Services\\AdminOrderItemDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-27T19:46:36.707Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 65,
+              "Title": "AdminOrderDto.cs",
+              "DocumentMoniker": "C:\\Users\\logeshwaranv\\Desktop\\ChapterEnd\\FinalProject\\Shoppe_MVC_Client\\Shoppe_MVC_Client\\Services\\AdminOrderDto.cs",
+              "RelativeDocumentMoniker": "Services\\AdminOrderDto.cs",
+              "ToolTip": "C:\\Users\\logeshwaranv\\Desktop\\ChapterEnd\\FinalProject\\Shoppe_MVC_Client\\Shoppe_MVC_Client\\Services\\AdminOrderDto.cs",
+              "RelativeToolTip": "Services\\AdminOrderDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-27T19:46:24.169Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 66,
+              "Title": "AdminOrderDetailsDto.cs",
+              "DocumentMoniker": "C:\\Users\\logeshwaranv\\Desktop\\ChapterEnd\\FinalProject\\Shoppe_MVC_Client\\Shoppe_MVC_Client\\Services\\AdminOrderDetailsDto.cs",
+              "RelativeDocumentMoniker": "Services\\AdminOrderDetailsDto.cs",
+              "ToolTip": "C:\\Users\\logeshwaranv\\Desktop\\ChapterEnd\\FinalProject\\Shoppe_MVC_Client\\Shoppe_MVC_Client\\Services\\AdminOrderDetailsDto.cs",
+              "RelativeToolTip": "Services\\AdminOrderDetailsDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-27T19:46:49.327Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 67,
+              "Title": "AdminOrderCustomerDto.cs",
+              "DocumentMoniker": "C:\\Users\\logeshwaranv\\Desktop\\ChapterEnd\\FinalProject\\Shoppe_MVC_Client\\Shoppe_MVC_Client\\Services\\AdminOrderCustomerDto.cs",
+              "RelativeDocumentMoniker": "Services\\AdminOrderCustomerDto.cs",
+              "ToolTip": "C:\\Users\\logeshwaranv\\Desktop\\ChapterEnd\\FinalProject\\Shoppe_MVC_Client\\Shoppe_MVC_Client\\Services\\AdminOrderCustomerDto.cs",
+              "RelativeToolTip": "Services\\AdminOrderCustomerDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-27T19:47:06.913Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 68,
+              "Title": "AdminLogin.cshtml",
+              "DocumentMoniker": "C:\\Users\\logeshwaranv\\Desktop\\ChapterEnd\\FinalProject\\Shoppe_MVC_Client\\Shoppe_MVC_Client\\Views\\Auth\\AdminLogin.cshtml",
+              "RelativeDocumentMoniker": "Views\\Auth\\AdminLogin.cshtml",
+              "ToolTip": "C:\\Users\\logeshwaranv\\Desktop\\ChapterEnd\\FinalProject\\Shoppe_MVC_Client\\Shoppe_MVC_Client\\Views\\Auth\\AdminLogin.cshtml",
+              "RelativeToolTip": "Views\\Auth\\AdminLogin.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-27T19:36:17.036Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 69,
+              "Title": "AdminDashboardVM.cs",
+              "DocumentMoniker": "C:\\Users\\logeshwaranv\\Desktop\\ChapterEnd\\FinalProject\\Shoppe_MVC_Client\\Shoppe_MVC_Client\\ViewModels\\AdminDashboardVM.cs",
+              "RelativeDocumentMoniker": "ViewModels\\AdminDashboardVM.cs",
+              "ToolTip": "C:\\Users\\logeshwaranv\\Desktop\\ChapterEnd\\FinalProject\\Shoppe_MVC_Client\\Shoppe_MVC_Client\\ViewModels\\AdminDashboardVM.cs",
+              "RelativeToolTip": "ViewModels\\AdminDashboardVM.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-27T18:17:03.011Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 70,
+              "Title": "AdminController.cs",
+              "DocumentMoniker": "C:\\Users\\logeshwaranv\\Desktop\\ChapterEnd\\FinalProject\\Shoppe_MVC_Client\\Shoppe_MVC_Client\\Controllers\\AdminController.cs",
+              "RelativeDocumentMoniker": "Controllers\\AdminController.cs",
+              "ToolTip": "C:\\Users\\logeshwaranv\\Desktop\\ChapterEnd\\FinalProject\\Shoppe_MVC_Client\\Shoppe_MVC_Client\\Controllers\\AdminController.cs",
+              "RelativeToolTip": "Controllers\\AdminController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACYAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-27T18:11:13.435Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 71,
+              "Title": "AdminApi.cs",
+              "DocumentMoniker": "C:\\Users\\logeshwaranv\\Desktop\\ChapterEnd\\FinalProject\\Shoppe_MVC_Client\\Shoppe_MVC_Client\\Services\\AdminApi.cs",
+              "RelativeDocumentMoniker": "Services\\AdminApi.cs",
+              "ToolTip": "C:\\Users\\logeshwaranv\\Desktop\\ChapterEnd\\FinalProject\\Shoppe_MVC_Client\\Shoppe_MVC_Client\\Services\\AdminApi.cs",
+              "RelativeToolTip": "Services\\AdminApi.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAIwDkAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-27T18:23:31.06Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 72,
+              "Title": "AddProduct.cshtml",
+              "DocumentMoniker": "C:\\Users\\logeshwaranv\\Desktop\\ChapterEnd\\FinalProject\\Shoppe_MVC_Client\\Shoppe_MVC_Client\\Views\\Retailer\\AddProduct.cshtml",
+              "RelativeDocumentMoniker": "Views\\Retailer\\AddProduct.cshtml",
+              "ToolTip": "C:\\Users\\logeshwaranv\\Desktop\\ChapterEnd\\FinalProject\\Shoppe_MVC_Client\\Shoppe_MVC_Client\\Views\\Retailer\\AddProduct.cshtml",
+              "RelativeToolTip": "Views\\Retailer\\AddProduct.cshtml",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAABIAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-27T19:11:53.127Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 73,
+              "Title": "AccountRegisterDto.cs",
+              "DocumentMoniker": "C:\\Users\\logeshwaranv\\Desktop\\ChapterEnd\\FinalProject\\Shoppe_MVC_Client\\Shoppe_MVC_Client\\Models\\Auth\\AccountRegisterDto.cs",
+              "RelativeDocumentMoniker": "Models\\Auth\\AccountRegisterDto.cs",
+              "ToolTip": "C:\\Users\\logeshwaranv\\Desktop\\ChapterEnd\\FinalProject\\Shoppe_MVC_Client\\Shoppe_MVC_Client\\Models\\Auth\\AccountRegisterDto.cs",
+              "RelativeToolTip": "Models\\Auth\\AccountRegisterDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-27T19:54:59.299Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

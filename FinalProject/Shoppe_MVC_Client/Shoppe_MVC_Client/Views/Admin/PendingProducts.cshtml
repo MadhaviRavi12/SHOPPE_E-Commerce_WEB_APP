@@ -1,0 +1,46 @@
+﻿@model IEnumerable<Shoppe_MVC_Client.Services.PendingProductDto>
+@{
+    ViewBag.Title = "Pending Products";
+}
+<h3>Pending Products</h3>
+
+@if (!(Model?.Any() ?? false))
+{
+    <div class="alert alert-success">No pending products 🎉</div>
+}
+else
+{
+    <table class="table table-hover">
+        <thead class="thead-light">
+            <tr><th>Product Id</th><th>Name</th><th>Category</th><th>Retailer</th><th>Price</th><th>Qty</th><th>Created</th><th>Actions</th></tr>
+        </thead>
+        <tbody>
+            @foreach (var p in Model)
+            {
+                <tr>
+                    <td>@p.ProductId</td>
+                    <td>@p.ProductName</td>
+                    <td>@p.CategoryName</td>
+                    <td>@p.Retailer</td>
+                    <td>₹@p.Price</td>
+                    <td>@p.Quantity</td>
+                    <td>@p.CreatedDate.ToLocalTime().ToString("dd-MMM-yyyy HH:mm")</td>
+                    <td class="d-flex">
+                        @using (Html.BeginForm("ApproveProduct", "Admin", FormMethod.Post, new { @class = "mr-1" }))
+                        {
+                            <input type="hidden" name="productId" value="@p.ProductId" />
+                            <input type="hidden" name="approve" value="true" />
+                            <button class="btn btn-sm btn-success">Approve</button>
+                        }
+                        @using (Html.BeginForm("ApproveProduct", "Admin", FormMethod.Post))
+                        {
+                            <input type="hidden" name="productId" value="@p.ProductId" />
+                            <input type="hidden" name="approve" value="false" />
+                            <button class="btn btn-sm btn-outline-danger">Reject</button>
+                        }
+                    </td>
+                </tr>
+            }
+        </tbody>
+    </table>
+}

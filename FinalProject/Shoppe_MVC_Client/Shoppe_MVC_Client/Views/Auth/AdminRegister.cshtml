@@ -1,0 +1,49 @@
+﻿@model Shoppe_MVC_Client.Models.Auth.AdminRegisterDto
+@{
+    ViewBag.Title = "Admin Signup";
+}
+
+<h3>Admin Signup</h3>
+
+@if (TempData["Err"] != null)
+{
+    <div class="alert alert-danger">@TempData["Err"]</div>
+}
+@if (TempData["Msg"] != null)
+{
+    <div class="alert alert-success">@TempData["Msg"]</div>
+}
+
+@using (Html.BeginForm("AdminRegister", "Auth", FormMethod.Post, new { @class = "card p-4 col-md-8" }))
+{
+    @Html.AntiForgeryToken()
+    <div class="form-row">
+        <div class="form-group col-md-6">
+            @Html.LabelFor(m => m.AdminName)
+            @Html.TextBoxFor(m => m.AdminName, new { @class = "form-control", placeholder = "Admin full name" })
+        </div>
+        <div class="form-group col-md-6">
+            @Html.LabelFor(m => m.Email)
+            @Html.TextBoxFor(m => m.Email, new { @class = "form-control", type = "email", placeholder = "you@example.com" })
+        </div>
+    </div>
+
+    <div class="form-row">
+        <div class="form-group col-md-6">
+            @Html.LabelFor(m => m.Password)
+            @Html.PasswordFor(m => m.Password, new { @class = "form-control", placeholder = "Password" })
+        </div>
+        <div class="form-group col-md-6">
+            @Html.LabelFor(m => m.Mobile)
+            @Html.TextBoxFor(m => m.Mobile, new { @class = "form-control", placeholder = "Mobile number" })
+        </div>
+    </div>
+
+    <div class="form-group">
+        @Html.LabelFor(m => m.Address)
+        @Html.TextAreaFor(m => m.Address, 3, 60, new { @class = "form-control", placeholder = "Address (optional)" })
+    </div>
+
+    <button class="btn btn-success">Register</button>
+    @Html.ActionLink("Already have an account? Login", "AdminLogin", "Auth", null, new { @class = "btn btn-link" })
+}

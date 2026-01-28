@@ -1,0 +1,173 @@
+﻿@model Shoppe_MVC_Client.ViewModels.AdminDashboardVm
+@{
+    Layout = "~/Views/Shared/_Layout.cshtml";
+    ViewBag.Title = "Admin Dashboard";
+
+    // Defensive checks to avoid Razor parser issues and C# 6+ operators
+    var hasStats = (Model != null && Model.Stats != null);
+    var hasRecentOrders = (Model != null && Model.RecentOrders != null && Model.RecentOrders.Any());
+    var hasPendingRetailersPreview = (Model != null && Model.PendingRetailersPreview != null && Model.PendingRetailersPreview.Any());
+    var hasPendingProductsPreview = (Model != null && Model.PendingProductsPreview != null && Model.PendingProductsPreview.Any());
+}
+
+<h3>Admin Dashboard</h3>
+
+@if (!hasStats)
+{
+    <div class="alert alert-danger">
+        Unable to load admin statistics.
+    </div>
+}
+else
+{
+    <div class="row">
+        <div class="col-md-3 mb-3">
+            <div class="card stat-card text-center">
+                <div class="stat-value">@Model.Stats.TotalCustomers</div>
+                <div class="stat-label">Customers</div>
+            </div>
+        </div>
+        <div class="col-md-3 mb-3">
+            <div class="card stat-card text-center">
+                <div class="stat-value">@Model.Stats.TotalRetailers</div>
+                <div class="stat-label">Retailers</div>
+            </div>
+        </div>
+        <div class="col-md-3 mb-3">
+            <div class="card stat-card text-center">
+                <div class="stat-value">@Model.Stats.PendingRetailers</div>
+                <div class="stat-label">Pending Retailers</div>
+            </div>
+        </div>
+        <div class="col-md-3 mb-3">
+            <div class="card stat-card text-center">
+                <div class="stat-value">@Model.Stats.PendingProducts</div>
+                <div class="stat-label">Pending Products</div>
+            </div>
+        </div>
+    </div>
+
+    <div class="btn-group mt-2">
+        @Html.ActionLink("Manage Retailers", "PendingRetailers", "Admin", null, new { @class = "btn btn-outline-primary" })
+        @Html.ActionLink("Manage Products", "PendingProducts", "Admin", null, new { @class = "btn btn-outline-secondary ml-2" })
+        @Html.ActionLink("All Orders", "Orders", "Admin", null, new { @class = "btn btn-outline-info ml-2" })
+    </div>
+
+    if (hasRecentOrders)
+    {
+        <h5 class="mt-4">Recent Orders</h5>
+        <table class="table table-sm">
+            <thead class="thead-light">
+                <tr>
+                    <th>#</th>
+                    <th>Date</th>
+                    <th>Total</th>
+                    <th>Status</th>
+                </tr>
+            </thead>
+            <tbody>
+                @foreach (var o in Model.RecentOrders)
+                {
+                    <tr>
+                        <td>@o.OrderId</td>
+                        <td>@o.OrderDate.ToLocalTime().ToString("dd-MMM-yyyy HH:mm")</td>
+                        <td>₹@o.TotalAmount</td>
+                        <td>@o.OrderStatus</td>
+                    </tr>
+                }
+            </tbody>
+        </table>
+    }
+
+    <div class="row">
+     
+        <div class="col-md-6">
+            <h5 class="mt-4">Pending Retailers (Preview)</h5>
+            @if (!hasPendingRetailersPreview)
+            {
+                <div class="alert alert-light border">No pending retailers.</div>
+            }
+            else
+            {
+                <table class="table table-sm">
+                    <thead class="thead-light">
+                        <tr>
+                            <th>Retailer Id</th>
+                            <th>Name</th>
+                            <th>Business</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        @foreach (var r in Model.PendingRetailersPreview)
+                        {
+                            <tr>
+                                <td>@r.RetailerId</td>
+                                <td>@r.RetailerName</td>
+                                <td>@r.BusinessName</td>
+                            </tr>
+                        }
+                    </tbody>
+                </table>
+                @Html.ActionLink("View All Pending Retailers", "PendingRetailers", "Admin", null, new { @class = "btn btn-sm btn-outline-primary" })
+            }
+        </div>
+
+      
+        <div class="col-md-6">
+            <h5 class="mt-4">Pending Products (Preview)</h5>
+            @if (!hasPendingProductsPreview)
+            {
+                <div class="alert alert-light border">No pending products.</div>
+            }
+            else
+            {
+                <table class="table table-sm">
+                    <thead class="thead-light">
+                        <tr>
+                            <th>Product Id</th>
+                            <th>Name</th>
+                            <th>Category</th>
+                            <th>Retailer</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        @foreach (var p in Model.PendingProductsPreview)
+                        {
+                            <tr>
+                                <td>@p.ProductId</td>
+                                <td>@p.ProductName</td>
+                                <td>@p.CategoryName</td>
+                                <td>@p.Retailer</td>
+                            </tr>
+                        }
+                    </tbody>
+                </table>
+                @Html.ActionLink("View All Pending Products", "PendingProducts", "Admin", null, new { @class = "btn btn-sm btn-outline-secondary" })
+            }
+        </div>
+    </div>
+}
+
+@section scripts {
+    <script>
+       
+        console.log('Admin dashboard scripts loaded.');
+    </script>
+}
+
+
+<style>
+   
+    .stat-card {
+        padding: 18px;
+    }
+
+        .stat-card .stat-value {
+            font-size: 28px;
+            font-weight: 700;
+        }
+
+        .stat-card .stat-label {
+            color: #6c757d;
+        }
+</style>

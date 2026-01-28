@@ -1,0 +1,244 @@
+﻿@{
+    var isAuthed = Session["Jwt"] != null;
+
+    
+    int? role = null;
+    var roleObj = Session["Role"];
+    if (roleObj != null)
+    {
+        if (roleObj is int ri) { role = ri; }
+        else
+        {
+            int parsed; if (int.TryParse(roleObj.ToString(), out parsed)) { role = parsed; }
+        }
+    }
+
+   
+    string dashUrl = Url.Action("Index", "Home");
+    if (role == 3) { dashUrl = Url.Action("Dashboard", "Customer"); }
+    if (role == 2) { dashUrl = Url.Action("Dashboard", "Retailer"); }
+    if (role == 1) { dashUrl = Url.Action("Dashboard", "Admin"); }
+}
+
+    @functions{
+        public static string IsActive(System.Web.Mvc.UrlHelper url, string ctrl, string act = null)
+        {
+            var rc = (System.Web.Routing.RouteData)url.RequestContext.RouteData;
+            var c = (rc.Values["controller"] ?? "").ToString();
+            var a = (rc.Values["action"] ?? "").ToString();
+            if (!string.Equals(c, ctrl, StringComparison.OrdinalIgnoreCase)) return "";
+            if (!string.IsNullOrEmpty(act) && !string.Equals(a, act, StringComparison.OrdinalIgnoreCase)) return "";
+            return "active";
+        }
+    }
+
+
+<nav class="navbar navbar-expand-lg navbar-light bg-white border-bottom shadow-sm">
+    <div class="container">
+
+
+
+        <a class="navbar-brand d-flex align-items-center" href="@Url.Action("Index", "Home")" title="Shoppe">
+            <img src="@Url.Content("~/Content/images/shoppe-logo.png")"
+                 alt="Shoppe"
+                 class="navbar-logo d-inline-block align-top"
+                 style="height:32px; width:auto; margin-right:8px;" />
+            <span class="fw-bold">Shoppe</span>
+        </a>
+
+
+
+
+        <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navMain"
+                aria-controls="navMain" aria-expanded="false" aria-label="Toggle navigation">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+
+
+        <div class="collapse navbar-collapse" id="navMain">
+            
+            <ul class="navbar-nav me-auto">
+               
+                @if (role == null || role == 3)
+                {
+                    <li class="nav-item @IsActive(Url, "Home", "Index")">
+                        @Html.ActionLink("Products", "Index", "Home", null, new { @class = "nav-link" })
+                    </li>
+
+                    if (role == 3)
+                    {
+                        <li class="nav-item @IsActive(Url, "Customer", "Orders")">
+                            @Html.ActionLink("My Orders", "Orders", "Customer", null, new { @class = "nav-link" })
+                        </li>
+                        <li class="nav-item @IsActive(Url, "Customer", "Wishlist")">
+                            @Html.ActionLink("Wishlist", "Wishlist", "Customer", null, new { @class = "nav-link" })
+                        </li>
+                        <li class="nav-item @IsActive(Url, "Customer", "Compare")">
+                            @Html.ActionLink("Compare", "Compare", "Customer", null, new { @class = "nav-link" })
+                        </li>
+                        <li class="nav-item @IsActive(Url, "Customer", "Cart")">
+                            @Html.ActionLink("Cart", "Cart", "Customer", null, new { @class = "nav-link" })
+                        </li>
+                    }
+                }
+                else if (role == 2)
+                {
+                   
+                    <li class="nav-item @IsActive(Url, "Retailer", "MyProducts")">
+                        @Html.ActionLink("My Products", "MyProducts", "Retailer", null, new { @class = "nav-link" })
+                    </li>
+                    <li class="nav-item @IsActive(Url, "Retailer", "AddProduct")">
+                        @Html.ActionLink("Add Product", "AddProduct", "Retailer", null, new { @class = "nav-link" })
+                    </li>
+                }
+                else if (role == 1)
+                {
+                   
+                    <li class="nav-item @IsActive(Url, "Admin", "PendingRetailers")">
+                        @Html.ActionLink("Pending Retailers", "PendingRetailers", "Admin", null, new { @class = "nav-link" })
+                    </li>
+                    <li class="nav-item @IsActive(Url, "Admin", "PendingProducts")">
+                        @Html.ActionLink("Pending Products", "PendingProducts", "Admin", null, new { @class = "nav-link" })
+                    </li>
+                    <li class="nav-item @IsActive(Url, "Admin", "Orders")">
+                        @Html.ActionLink("Orders", "Orders", "Admin", null, new { @class = "nav-link" })
+                    </li>
+                }
+            </ul>
+
+           
+            <ul class="navbar-nav ml-auto align-items-center">
+                @if (!isAuthed)
+                {
+                    <li class="nav-item">
+                        @Html.ActionLink("Login / Signup", "RoleSelect", "Auth", null, new { @class = "btn btn-outline-primary" })
+                    </li>
+                }
+                else
+                {
+                    <li class="nav-item dropdown mr-2">
+                      
+                        <a class="nav-link dropdown-toggle d-flex align-items-center" href="#" id="accDropdown"
+                           role="button" data-bs-toggle="dropdown" aria-expanded="false"
+                           title="@(role==1?"Admin":role==2?"Retailer":"Customer")">
+                            <span class="avatar-circle me-2">@((role==1)?"A":(role==2)?"R":"C")</span>
+                            <span>My Account</span>
+                        </a>
+
+
+                        <ul class="dropdown-menu dropdown-menu-right" aria-labelledby="accDropdown">
+                          
+                            <li><a class="dropdown-item" href="@dashUrl">My Dashboard</a></li>
+
+
+
+                            @if (role == 1)
+                            {
+                                <li class="dropdown-header">Admin</li>
+                                <li>@Html.ActionLink("Pending Retailers", "PendingRetailers", "Admin", null, new { @class = "dropdown-item" })</li>
+                                <li>@Html.ActionLink("Pending Products", "PendingProducts", "Admin", null, new { @class = "dropdown-item" })</li>
+                                <li>@Html.ActionLink("Orders", "Orders", "Admin", null, new { @class = "dropdown-item" })</li>
+                                <li class="dropdown-divider"></li>
+                            }
+
+
+
+                            @if (role == 2)
+                            {
+                                <li class="dropdown-header">Retailer</li>
+                                <li>@Html.ActionLink("My Products", "MyProducts", "Retailer", null, new { @class = "dropdown-item" })</li>
+                                <li>@Html.ActionLink("Add Product", "AddProduct", "Retailer", null, new { @class = "dropdown-item" })</li>
+                                <li class="dropdown-divider"></li>
+                            }
+
+
+
+
+                            @if (role == 3)
+                            {
+                                <li class="dropdown-header">Customer</li>
+                                <li>@Html.ActionLink("My Orders", "Orders", "Customer", null, new { @class = "dropdown-item" })</li>
+                                <li>@Html.ActionLink("Wishlist", "Wishlist", "Customer", null, new { @class = "dropdown-item" })</li>
+                                <li>@Html.ActionLink("Compare", "Compare", "Customer", null, new { @class = "dropdown-item" })</li>
+                                <li>@Html.ActionLink("Cart", "Cart", "Customer", null, new { @class = "dropdown-item" })</li>
+                                <li class="dropdown-divider"></li>
+                            }
+
+
+                            <li>@Html.ActionLink("Logout", "Logout", "Auth", null, new { @class = "dropdown-item text-danger" })</li>
+                        </ul>
+                    </li>
+
+                   
+                    <li class="nav-item">
+                        @Html.ActionLink("Logout", "Logout", "Auth", null, new { @class = "btn btn-outline-danger" })
+                    </li>
+                }
+            </ul>
+        </div>
+    </div>
+</nav>
+
+<style>
+    .avatar-circle {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        width: 28px;
+        height: 28px;
+        border-radius: 50%;
+        background: #0d6efd;
+        color: #fff;
+        font-weight: 700;
+    }
+
+    .navbar .nav-item.active > .nav-link {
+        font-weight: 600;
+        color: #0d6efd !important; 
+    }
+
+
+    .navbar-brand img {
+        transition: transform .2s ease;
+    }
+
+    .navbar-brand:hover img {
+        transform: scale(1.05);
+    }
+
+
+    .navbar-logo {
+        height: 80px;
+        width: auto; 
+        transition: transform .2s ease;
+    }
+
+        .navbar-logo:hover {
+            transform: scale(1.05);
+        }
+
+
+
+</style>
+
+<script>
+  
+  (function(){
+    var isAuthed = '@(isAuthed ? "1" : "0")';
+    document.addEventListener('DOMContentLoaded', function(){
+      var elems = document.querySelectorAll('.require-login');
+      [].forEach.call(elems, function(el){
+        el.addEventListener('click', function(e){
+          if(isAuthed === "0"){
+            e.preventDefault();
+            if (window.$ && $("#loginRequiredModal").modal) {
+               $("#loginRequiredModal").modal("show");
+            } else {
+               alert("Please login to continue.");
+            }
+          }
+        });
+      });
+    });
+  })();
+</script>

@@ -1,0 +1,31 @@
+﻿@model Shoppe_MVC_Client.ViewModels.CustomerDashboardVm
+@{
+    ViewBag.Title = "Customer Dashboard";
+}
+<h3>My Account</h3>
+
+<div class="card p-3">
+    <div class="row">
+        <div class="col-md-6">
+            <div><strong>Name:</strong>Name: @Model.Profile.CustomerName</div>
+            <div><strong>Email:</strong> Email: @Model.Profile.Email</div>
+            <div><strong>Mobile:</strong> Mobile: @Model.Profile.Mobile</div>
+        </div>
+        <div class="col-md-6">
+            <div><strong>Address:</strong><br /> Address: @Model.Profile.Address</div>
+        </div>
+    </div>
+</div>
+<div class="mt-3 btn-toolbar">
+    <div class="mt-3 btn-group">
+        @Html.ActionLink("My Orders", "Orders", "Customer", null, new { @class = "btn btn-outline-primary" })
+        @Html.ActionLink("Wishlist", "Wishlist", "Customer", null, new { @class = "btn btn-outline-secondary" })
+        @Html.ActionLink("Compare", "Compare", "Customer", null, new { @class = "btn btn-outline-info" })
+        @Html.ActionLink("Cart", "Cart", "Customer", null, new { @class = "btn btn-outline-dark" })
+    </div>
+
+    <div class="mt-3">
+        @Html.ActionLink("Logout", "Logout", "Auth", null, new { @class = "btn btn-outline-danger" })
+    </div>
+
+</div>

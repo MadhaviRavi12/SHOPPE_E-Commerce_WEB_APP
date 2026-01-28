@@ -1,0 +1,56 @@
+﻿@model IEnumerable<Shoppe_MVC_Client.Services.RetailerProductDto>
+@{
+    ViewBag.Title = "My Products";
+}
+<h3>My Products</h3>
+
+@if (!(Model?.Any() ?? false))
+{
+    <div class="alert alert-info">No products yet. Add one!</div>
+    <a class="btn btn-success" href="@Url.Action("AddProduct","Retailer")">Add Product</a>
+}
+else
+{
+    <table class="table table-striped">
+        <thead class="thead-light">
+            <tr>
+                <th>Product</th>
+                <th>Price</th>
+                <th>Qty</th>
+                <th>Approved</th>
+                <th>Out of Stock</th>
+                <th style="width:240px;">Actions</th>
+            </tr>
+        </thead>
+        <tbody>
+            @foreach (var p in Model)
+            {
+                <tr>
+                    <td>@p.ProductName</td>
+                    <td>₹@p.Price</td>
+                    <td>@p.Quantity</td>
+                    <td>@(p.IsApproved ? "Yes" : "No")</td>
+                    <td>@(p.IsOutOfStock ? "Yes" : "No")</td>
+                    <td>
+                        @using (Html.BeginForm("UpdateStock", "Retailer", FormMethod.Post, new { @class = "form-inline d-inline" }))
+                        {
+                            <input type="hidden" name="productId" value="@p.ProductId" />
+                            <input type="number" name="qty" class="form-control form-control-sm mr-1" style="width:80px" placeholder="Qty" min="0" />
+                            <button class="btn btn-sm btn-outline-secondary">Update</button>
+                        }
+                        @if (!p.IsApproved)
+                        {
+                            using (Html.BeginForm("DeleteUnapproved", "Retailer", FormMethod.Post, new { @class = "d-inline" }))
+                            {
+                                <input type="hidden" name="productId" value="@p.ProductId" />
+                                <button class="btn btn-sm btn-outline-danger">Delete</button>
+                            }
+                        }
+                    </td>
+                </tr>
+            }
+        </tbody>
+    </table>
+
+    <a class="btn btn-success" href="@Url.Action("AddProduct","Retailer")">Add Product</a>
+}

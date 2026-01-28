@@ -1,0 +1,590 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\logeshwaranv\\Desktop\\ChapterEnd\\FinalProject\\Shoppe_WebAPI_Server\\Shoppe_WebAPI_Server\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{930D9514-7CBA-4D94-8E50-49B071686587}|Shoppe_WebAPI_Server.csproj|c:\\users\\logeshwaranv\\desktop\\chapterend\\finalproject\\shoppe_webapi_server\\shoppe_webapi_server\\app_start\\webapiconfig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{930D9514-7CBA-4D94-8E50-49B071686587}|Shoppe_WebAPI_Server.csproj|solutionrelative:app_start\\webapiconfig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{930D9514-7CBA-4D94-8E50-49B071686587}|Shoppe_WebAPI_Server.csproj|C:\\Users\\logeshwaranv\\Desktop\\ChapterEnd\\FinalProject\\Shoppe_WebAPI_Server\\Shoppe_WebAPI_Server\\dtos\\auth\\resetpasswordrequestdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{930D9514-7CBA-4D94-8E50-49B071686587}|Shoppe_WebAPI_Server.csproj|solutionrelative:dtos\\auth\\resetpasswordrequestdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{930D9514-7CBA-4D94-8E50-49B071686587}|Shoppe_WebAPI_Server.csproj|C:\\Users\\logeshwaranv\\Desktop\\ChapterEnd\\FinalProject\\Shoppe_WebAPI_Server\\Shoppe_WebAPI_Server\\controllers\\valuescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{930D9514-7CBA-4D94-8E50-49B071686587}|Shoppe_WebAPI_Server.csproj|solutionrelative:controllers\\valuescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{930D9514-7CBA-4D94-8E50-49B071686587}|Shoppe_WebAPI_Server.csproj|C:\\Users\\logeshwaranv\\Desktop\\ChapterEnd\\FinalProject\\Shoppe_WebAPI_Server\\Shoppe_WebAPI_Server\\startup.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{930D9514-7CBA-4D94-8E50-49B071686587}|Shoppe_WebAPI_Server.csproj|solutionrelative:startup.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{930D9514-7CBA-4D94-8E50-49B071686587}|Shoppe_WebAPI_Server.csproj|C:\\Users\\logeshwaranv\\Desktop\\ChapterEnd\\FinalProject\\Shoppe_WebAPI_Server\\Shoppe_WebAPI_Server\\dtos\\retailerregisterdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{930D9514-7CBA-4D94-8E50-49B071686587}|Shoppe_WebAPI_Server.csproj|solutionrelative:dtos\\retailerregisterdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{930D9514-7CBA-4D94-8E50-49B071686587}|Shoppe_WebAPI_Server.csproj|C:\\Users\\logeshwaranv\\Desktop\\ChapterEnd\\FinalProject\\Shoppe_WebAPI_Server\\Shoppe_WebAPI_Server\\controllers\\retailer\\retailer\\retailerproductscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{930D9514-7CBA-4D94-8E50-49B071686587}|Shoppe_WebAPI_Server.csproj|solutionrelative:controllers\\retailer\\retailer\\retailerproductscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{930D9514-7CBA-4D94-8E50-49B071686587}|Shoppe_WebAPI_Server.csproj|C:\\Users\\logeshwaranv\\Desktop\\ChapterEnd\\FinalProject\\Shoppe_WebAPI_Server\\Shoppe_WebAPI_Server\\controllers\\retailer\\retailer\\retailerdashboardcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{930D9514-7CBA-4D94-8E50-49B071686587}|Shoppe_WebAPI_Server.csproj|solutionrelative:controllers\\retailer\\retailer\\retailerdashboardcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{930D9514-7CBA-4D94-8E50-49B071686587}|Shoppe_WebAPI_Server.csproj|C:\\Users\\logeshwaranv\\Desktop\\ChapterEnd\\FinalProject\\Shoppe_WebAPI_Server\\Shoppe_WebAPI_Server\\controllers\\auth\\registercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{930D9514-7CBA-4D94-8E50-49B071686587}|Shoppe_WebAPI_Server.csproj|solutionrelative:controllers\\auth\\registercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{930D9514-7CBA-4D94-8E50-49B071686587}|Shoppe_WebAPI_Server.csproj|C:\\Users\\logeshwaranv\\Desktop\\ChapterEnd\\FinalProject\\Shoppe_WebAPI_Server\\Shoppe_WebAPI_Server\\dtos\\productsearchdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{930D9514-7CBA-4D94-8E50-49B071686587}|Shoppe_WebAPI_Server.csproj|solutionrelative:dtos\\productsearchdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{930D9514-7CBA-4D94-8E50-49B071686587}|Shoppe_WebAPI_Server.csproj|C:\\Users\\logeshwaranv\\Desktop\\ChapterEnd\\FinalProject\\Shoppe_WebAPI_Server\\Shoppe_WebAPI_Server\\dtos\\productaddrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{930D9514-7CBA-4D94-8E50-49B071686587}|Shoppe_WebAPI_Server.csproj|solutionrelative:dtos\\productaddrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{930D9514-7CBA-4D94-8E50-49B071686587}|Shoppe_WebAPI_Server.csproj|C:\\Users\\logeshwaranv\\Desktop\\ChapterEnd\\FinalProject\\Shoppe_WebAPI_Server\\Shoppe_WebAPI_Server\\controllers\\auth\\passwordresetcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{930D9514-7CBA-4D94-8E50-49B071686587}|Shoppe_WebAPI_Server.csproj|solutionrelative:controllers\\auth\\passwordresetcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{930D9514-7CBA-4D94-8E50-49B071686587}|Shoppe_WebAPI_Server.csproj|C:\\Users\\logeshwaranv\\Desktop\\ChapterEnd\\FinalProject\\Shoppe_WebAPI_Server\\Shoppe_WebAPI_Server\\helpers\\passwordhelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{930D9514-7CBA-4D94-8E50-49B071686587}|Shoppe_WebAPI_Server.csproj|solutionrelative:helpers\\passwordhelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{930D9514-7CBA-4D94-8E50-49B071686587}|Shoppe_WebAPI_Server.csproj|C:\\Users\\logeshwaranv\\Desktop\\ChapterEnd\\FinalProject\\Shoppe_WebAPI_Server\\Shoppe_WebAPI_Server\\controllers\\orderscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{930D9514-7CBA-4D94-8E50-49B071686587}|Shoppe_WebAPI_Server.csproj|solutionrelative:controllers\\orderscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{930D9514-7CBA-4D94-8E50-49B071686587}|Shoppe_WebAPI_Server.csproj|C:\\Users\\logeshwaranv\\Desktop\\ChapterEnd\\FinalProject\\Shoppe_WebAPI_Server\\Shoppe_WebAPI_Server\\dtos\\loginresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{930D9514-7CBA-4D94-8E50-49B071686587}|Shoppe_WebAPI_Server.csproj|solutionrelative:dtos\\loginresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{930D9514-7CBA-4D94-8E50-49B071686587}|Shoppe_WebAPI_Server.csproj|C:\\Users\\logeshwaranv\\Desktop\\ChapterEnd\\FinalProject\\Shoppe_WebAPI_Server\\Shoppe_WebAPI_Server\\dtos\\auth\\loginrequestdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{930D9514-7CBA-4D94-8E50-49B071686587}|Shoppe_WebAPI_Server.csproj|solutionrelative:dtos\\auth\\loginrequestdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{930D9514-7CBA-4D94-8E50-49B071686587}|Shoppe_WebAPI_Server.csproj|C:\\Users\\logeshwaranv\\Desktop\\ChapterEnd\\FinalProject\\Shoppe_WebAPI_Server\\Shoppe_WebAPI_Server\\dtos\\logindto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{930D9514-7CBA-4D94-8E50-49B071686587}|Shoppe_WebAPI_Server.csproj|solutionrelative:dtos\\logindto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{930D9514-7CBA-4D94-8E50-49B071686587}|Shoppe_WebAPI_Server.csproj|C:\\Users\\logeshwaranv\\Desktop\\ChapterEnd\\FinalProject\\Shoppe_WebAPI_Server\\Shoppe_WebAPI_Server\\dtos\\homeproductdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{930D9514-7CBA-4D94-8E50-49B071686587}|Shoppe_WebAPI_Server.csproj|solutionrelative:dtos\\homeproductdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{930D9514-7CBA-4D94-8E50-49B071686587}|Shoppe_WebAPI_Server.csproj|C:\\Users\\logeshwaranv\\Desktop\\ChapterEnd\\FinalProject\\Shoppe_WebAPI_Server\\Shoppe_WebAPI_Server\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{930D9514-7CBA-4D94-8E50-49B071686587}|Shoppe_WebAPI_Server.csproj|solutionrelative:controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{930D9514-7CBA-4D94-8E50-49B071686587}|Shoppe_WebAPI_Server.csproj|C:\\Users\\logeshwaranv\\Desktop\\ChapterEnd\\FinalProject\\Shoppe_WebAPI_Server\\Shoppe_WebAPI_Server\\dtos\\auth\\forgetpasswordrequestdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{930D9514-7CBA-4D94-8E50-49B071686587}|Shoppe_WebAPI_Server.csproj|solutionrelative:dtos\\auth\\forgetpasswordrequestdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{930D9514-7CBA-4D94-8E50-49B071686587}|Shoppe_WebAPI_Server.csproj|C:\\Users\\logeshwaranv\\Desktop\\ChapterEnd\\FinalProject\\Shoppe_WebAPI_Server\\Shoppe_WebAPI_Server\\dtos\\customerregisterdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{930D9514-7CBA-4D94-8E50-49B071686587}|Shoppe_WebAPI_Server.csproj|solutionrelative:dtos\\customerregisterdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{930D9514-7CBA-4D94-8E50-49B071686587}|Shoppe_WebAPI_Server.csproj|C:\\Users\\logeshwaranv\\Desktop\\ChapterEnd\\FinalProject\\Shoppe_WebAPI_Server\\Shoppe_WebAPI_Server\\controllers\\customer\\customerproductscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{930D9514-7CBA-4D94-8E50-49B071686587}|Shoppe_WebAPI_Server.csproj|solutionrelative:controllers\\customer\\customerproductscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{930D9514-7CBA-4D94-8E50-49B071686587}|Shoppe_WebAPI_Server.csproj|C:\\Users\\logeshwaranv\\Desktop\\ChapterEnd\\FinalProject\\Shoppe_WebAPI_Server\\Shoppe_WebAPI_Server\\controllers\\customer\\customerfeaturescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{930D9514-7CBA-4D94-8E50-49B071686587}|Shoppe_WebAPI_Server.csproj|solutionrelative:controllers\\customer\\customerfeaturescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{930D9514-7CBA-4D94-8E50-49B071686587}|Shoppe_WebAPI_Server.csproj|C:\\Users\\logeshwaranv\\Desktop\\ChapterEnd\\FinalProject\\Shoppe_WebAPI_Server\\Shoppe_WebAPI_Server\\controllers\\customer\\customerdashboardcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{930D9514-7CBA-4D94-8E50-49B071686587}|Shoppe_WebAPI_Server.csproj|solutionrelative:controllers\\customer\\customerdashboardcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{930D9514-7CBA-4D94-8E50-49B071686587}|Shoppe_WebAPI_Server.csproj|C:\\Users\\logeshwaranv\\Desktop\\ChapterEnd\\FinalProject\\Shoppe_WebAPI_Server\\Shoppe_WebAPI_Server\\dtos\\compareproductdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{930D9514-7CBA-4D94-8E50-49B071686587}|Shoppe_WebAPI_Server.csproj|solutionrelative:dtos\\compareproductdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{930D9514-7CBA-4D94-8E50-49B071686587}|Shoppe_WebAPI_Server.csproj|C:\\Users\\logeshwaranv\\Desktop\\ChapterEnd\\FinalProject\\Shoppe_WebAPI_Server\\Shoppe_WebAPI_Server\\controllers\\customer\\comparecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{930D9514-7CBA-4D94-8E50-49B071686587}|Shoppe_WebAPI_Server.csproj|solutionrelative:controllers\\customer\\comparecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{930D9514-7CBA-4D94-8E50-49B071686587}|Shoppe_WebAPI_Server.csproj|C:\\Users\\logeshwaranv\\Desktop\\ChapterEnd\\FinalProject\\Shoppe_WebAPI_Server\\Shoppe_WebAPI_Server\\controllers\\auth\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{930D9514-7CBA-4D94-8E50-49B071686587}|Shoppe_WebAPI_Server.csproj|solutionrelative:controllers\\auth\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{930D9514-7CBA-4D94-8E50-49B071686587}|Shoppe_WebAPI_Server.csproj|C:\\Users\\logeshwaranv\\Desktop\\ChapterEnd\\FinalProject\\Shoppe_WebAPI_Server\\Shoppe_WebAPI_Server\\controllers\\admin\\adminretailerscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{930D9514-7CBA-4D94-8E50-49B071686587}|Shoppe_WebAPI_Server.csproj|solutionrelative:controllers\\admin\\adminretailerscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{930D9514-7CBA-4D94-8E50-49B071686587}|Shoppe_WebAPI_Server.csproj|C:\\Users\\logeshwaranv\\Desktop\\ChapterEnd\\FinalProject\\Shoppe_WebAPI_Server\\Shoppe_WebAPI_Server\\dtos\\adminregisterdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{930D9514-7CBA-4D94-8E50-49B071686587}|Shoppe_WebAPI_Server.csproj|solutionrelative:dtos\\adminregisterdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{930D9514-7CBA-4D94-8E50-49B071686587}|Shoppe_WebAPI_Server.csproj|C:\\Users\\logeshwaranv\\Desktop\\ChapterEnd\\FinalProject\\Shoppe_WebAPI_Server\\Shoppe_WebAPI_Server\\controllers\\admin\\adminproductscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{930D9514-7CBA-4D94-8E50-49B071686587}|Shoppe_WebAPI_Server.csproj|solutionrelative:controllers\\admin\\adminproductscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{930D9514-7CBA-4D94-8E50-49B071686587}|Shoppe_WebAPI_Server.csproj|C:\\Users\\logeshwaranv\\Desktop\\ChapterEnd\\FinalProject\\Shoppe_WebAPI_Server\\Shoppe_WebAPI_Server\\controllers\\admin\\adminorderscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{930D9514-7CBA-4D94-8E50-49B071686587}|Shoppe_WebAPI_Server.csproj|solutionrelative:controllers\\admin\\adminorderscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{930D9514-7CBA-4D94-8E50-49B071686587}|Shoppe_WebAPI_Server.csproj|C:\\Users\\logeshwaranv\\Desktop\\ChapterEnd\\FinalProject\\Shoppe_WebAPI_Server\\Shoppe_WebAPI_Server\\controllers\\admin\\admindashboardcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{930D9514-7CBA-4D94-8E50-49B071686587}|Shoppe_WebAPI_Server.csproj|solutionrelative:controllers\\admin\\admindashboardcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{930D9514-7CBA-4D94-8E50-49B071686587}|Shoppe_WebAPI_Server.csproj|C:\\Users\\logeshwaranv\\Desktop\\ChapterEnd\\FinalProject\\Shoppe_WebAPI_Server\\Shoppe_WebAPI_Server\\dtos\\accountregisterdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{930D9514-7CBA-4D94-8E50-49B071686587}|Shoppe_WebAPI_Server.csproj|solutionrelative:dtos\\accountregisterdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{930D9514-7CBA-4D94-8E50-49B071686587}|Shoppe_WebAPI_Server.csproj|C:\\Users\\logeshwaranv\\Desktop\\ChapterEnd\\FinalProject\\Shoppe_WebAPI_Server\\Shoppe_WebAPI_Server\\controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{930D9514-7CBA-4D94-8E50-49B071686587}|Shoppe_WebAPI_Server.csproj|solutionrelative:controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{930D9514-7CBA-4D94-8E50-49B071686587}|Shoppe_WebAPI_Server.csproj|C:\\Users\\logeshwaranv\\Desktop\\ChapterEnd\\FinalProject\\Shoppe_WebAPI_Server\\Shoppe_WebAPI_Server\\web.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{930D9514-7CBA-4D94-8E50-49B071686587}|Shoppe_WebAPI_Server.csproj|solutionrelative:web.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{930D9514-7CBA-4D94-8E50-49B071686587}|Shoppe_WebAPI_Server.csproj|C:\\Users\\logeshwaranv\\Desktop\\ChapterEnd\\FinalProject\\Shoppe_WebAPI_Server\\Shoppe_WebAPI_Server\\models\\shoppedbmodel.edmx||{C99AEA30-8E36-4515-B76F-496F5A48A6AA}|",
+      "RelativeMoniker": "D:0:0:{930D9514-7CBA-4D94-8E50-49B071686587}|Shoppe_WebAPI_Server.csproj|solutionrelative:models\\shoppedbmodel.edmx||{C99AEA30-8E36-4515-B76F-496F5A48A6AA}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 7,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "C:\\Users\\logeshwaranv\\Desktop\\ChapterEnd\\FinalProject\\Shoppe_WebAPI_Server\\Shoppe_WebAPI_Server\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "Controllers\\HomeController.cs",
+              "ToolTip": "C:\\Users\\logeshwaranv\\Desktop\\ChapterEnd\\FinalProject\\Shoppe_WebAPI_Server\\Shoppe_WebAPI_Server\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "Controllers\\HomeController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-23T09:12:15.523Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "RetailerProductsController.cs",
+              "DocumentMoniker": "C:\\Users\\logeshwaranv\\Desktop\\ChapterEnd\\FinalProject\\Shoppe_WebAPI_Server\\Shoppe_WebAPI_Server\\Controllers\\Retailer\\retailer\\RetailerProductsController.cs",
+              "RelativeDocumentMoniker": "Controllers\\Retailer\\retailer\\RetailerProductsController.cs",
+              "ToolTip": "C:\\Users\\logeshwaranv\\Desktop\\ChapterEnd\\FinalProject\\Shoppe_WebAPI_Server\\Shoppe_WebAPI_Server\\Controllers\\Retailer\\retailer\\RetailerProductsController.cs",
+              "RelativeToolTip": "Controllers\\Retailer\\retailer\\RetailerProductsController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAHcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-25T17:45:34.572Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "RetailerRegisterDto.cs",
+              "DocumentMoniker": "C:\\Users\\logeshwaranv\\Desktop\\ChapterEnd\\FinalProject\\Shoppe_WebAPI_Server\\Shoppe_WebAPI_Server\\DTOs\\RetailerRegisterDto.cs",
+              "RelativeDocumentMoniker": "DTOs\\RetailerRegisterDto.cs",
+              "ToolTip": "C:\\Users\\logeshwaranv\\Desktop\\ChapterEnd\\FinalProject\\Shoppe_WebAPI_Server\\Shoppe_WebAPI_Server\\DTOs\\RetailerRegisterDto.cs",
+              "RelativeToolTip": "DTOs\\RetailerRegisterDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-24T17:15:37.788Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Startup.cs",
+              "DocumentMoniker": "C:\\Users\\logeshwaranv\\Desktop\\ChapterEnd\\FinalProject\\Shoppe_WebAPI_Server\\Shoppe_WebAPI_Server\\Startup.cs",
+              "RelativeDocumentMoniker": "Startup.cs",
+              "ToolTip": "C:\\Users\\logeshwaranv\\Desktop\\ChapterEnd\\FinalProject\\Shoppe_WebAPI_Server\\Shoppe_WebAPI_Server\\Startup.cs",
+              "RelativeToolTip": "Startup.cs",
+              "ViewState": "AgIAABEAAAAAAAAAAAAxwCgAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-23T20:45:19.593Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ValuesController.cs",
+              "DocumentMoniker": "C:\\Users\\logeshwaranv\\Desktop\\ChapterEnd\\FinalProject\\Shoppe_WebAPI_Server\\Shoppe_WebAPI_Server\\Controllers\\ValuesController.cs",
+              "RelativeDocumentMoniker": "Controllers\\ValuesController.cs",
+              "ToolTip": "C:\\Users\\logeshwaranv\\Desktop\\ChapterEnd\\FinalProject\\Shoppe_WebAPI_Server\\Shoppe_WebAPI_Server\\Controllers\\ValuesController.cs",
+              "RelativeToolTip": "Controllers\\ValuesController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-22T13:05:41.048Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "WebApiConfig.cs",
+              "DocumentMoniker": "C:\\Users\\logeshwaranv\\Desktop\\ChapterEnd\\FinalProject\\Shoppe_WebAPI_Server\\Shoppe_WebAPI_Server\\App_Start\\WebApiConfig.cs",
+              "RelativeDocumentMoniker": "App_Start\\WebApiConfig.cs",
+              "ToolTip": "C:\\Users\\logeshwaranv\\Desktop\\ChapterEnd\\FinalProject\\Shoppe_WebAPI_Server\\Shoppe_WebAPI_Server\\App_Start\\WebApiConfig.cs",
+              "RelativeToolTip": "App_Start\\WebApiConfig.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADEAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-27T20:42:57.849Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ResetPasswordRequestDto.cs",
+              "DocumentMoniker": "C:\\Users\\logeshwaranv\\Desktop\\ChapterEnd\\FinalProject\\Shoppe_WebAPI_Server\\Shoppe_WebAPI_Server\\DTOs\\Auth\\ResetPasswordRequestDto.cs",
+              "RelativeDocumentMoniker": "DTOs\\Auth\\ResetPasswordRequestDto.cs",
+              "ToolTip": "C:\\Users\\logeshwaranv\\Desktop\\ChapterEnd\\FinalProject\\Shoppe_WebAPI_Server\\Shoppe_WebAPI_Server\\DTOs\\Auth\\ResetPasswordRequestDto.cs",
+              "RelativeToolTip": "DTOs\\Auth\\ResetPasswordRequestDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-25T10:37:36.221Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "RetailerDashboardController.cs",
+              "DocumentMoniker": "C:\\Users\\logeshwaranv\\Desktop\\ChapterEnd\\FinalProject\\Shoppe_WebAPI_Server\\Shoppe_WebAPI_Server\\Controllers\\Retailer\\retailer\\RetailerDashboardController.cs",
+              "RelativeDocumentMoniker": "Controllers\\Retailer\\retailer\\RetailerDashboardController.cs",
+              "ToolTip": "C:\\Users\\logeshwaranv\\Desktop\\ChapterEnd\\FinalProject\\Shoppe_WebAPI_Server\\Shoppe_WebAPI_Server\\Controllers\\Retailer\\retailer\\RetailerDashboardController.cs",
+              "RelativeToolTip": "Controllers\\Retailer\\retailer\\RetailerDashboardController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-25T17:46:13.306Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "RegisterController.cs",
+              "DocumentMoniker": "C:\\Users\\logeshwaranv\\Desktop\\ChapterEnd\\FinalProject\\Shoppe_WebAPI_Server\\Shoppe_WebAPI_Server\\Controllers\\Auth\\RegisterController.cs",
+              "RelativeDocumentMoniker": "Controllers\\Auth\\RegisterController.cs",
+              "ToolTip": "C:\\Users\\logeshwaranv\\Desktop\\ChapterEnd\\FinalProject\\Shoppe_WebAPI_Server\\Shoppe_WebAPI_Server\\Controllers\\Auth\\RegisterController.cs",
+              "RelativeToolTip": "Controllers\\Auth\\RegisterController.cs",
+              "ViewState": "AgIAADwAAAAAAAAAAAA8wBMAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-23T21:41:41.992Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "ProductSearchDto.cs",
+              "DocumentMoniker": "C:\\Users\\logeshwaranv\\Desktop\\ChapterEnd\\FinalProject\\Shoppe_WebAPI_Server\\Shoppe_WebAPI_Server\\DTOs\\ProductSearchDto.cs",
+              "RelativeDocumentMoniker": "DTOs\\ProductSearchDto.cs",
+              "ToolTip": "C:\\Users\\logeshwaranv\\Desktop\\ChapterEnd\\FinalProject\\Shoppe_WebAPI_Server\\Shoppe_WebAPI_Server\\DTOs\\ProductSearchDto.cs",
+              "RelativeToolTip": "DTOs\\ProductSearchDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-23T07:00:10.778Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "ProductAddRequest.cs",
+              "DocumentMoniker": "C:\\Users\\logeshwaranv\\Desktop\\ChapterEnd\\FinalProject\\Shoppe_WebAPI_Server\\Shoppe_WebAPI_Server\\DTOs\\ProductAddRequest.cs",
+              "RelativeDocumentMoniker": "DTOs\\ProductAddRequest.cs",
+              "ToolTip": "C:\\Users\\logeshwaranv\\Desktop\\ChapterEnd\\FinalProject\\Shoppe_WebAPI_Server\\Shoppe_WebAPI_Server\\DTOs\\ProductAddRequest.cs",
+              "RelativeToolTip": "DTOs\\ProductAddRequest.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-23T16:59:18.236Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "PasswordResetController.cs",
+              "DocumentMoniker": "C:\\Users\\logeshwaranv\\Desktop\\ChapterEnd\\FinalProject\\Shoppe_WebAPI_Server\\Shoppe_WebAPI_Server\\Controllers\\Auth\\PasswordResetController.cs",
+              "RelativeDocumentMoniker": "Controllers\\Auth\\PasswordResetController.cs",
+              "ToolTip": "C:\\Users\\logeshwaranv\\Desktop\\ChapterEnd\\FinalProject\\Shoppe_WebAPI_Server\\Shoppe_WebAPI_Server\\Controllers\\Auth\\PasswordResetController.cs",
+              "RelativeToolTip": "Controllers\\Auth\\PasswordResetController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB8AAAA/AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-25T10:38:36.244Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "PasswordHelper.cs",
+              "DocumentMoniker": "C:\\Users\\logeshwaranv\\Desktop\\ChapterEnd\\FinalProject\\Shoppe_WebAPI_Server\\Shoppe_WebAPI_Server\\Helpers\\PasswordHelper.cs",
+              "RelativeDocumentMoniker": "Helpers\\PasswordHelper.cs",
+              "ToolTip": "C:\\Users\\logeshwaranv\\Desktop\\ChapterEnd\\FinalProject\\Shoppe_WebAPI_Server\\Shoppe_WebAPI_Server\\Helpers\\PasswordHelper.cs",
+              "RelativeToolTip": "Helpers\\PasswordHelper.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-23T07:47:30.257Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "OrdersController.cs",
+              "DocumentMoniker": "C:\\Users\\logeshwaranv\\Desktop\\ChapterEnd\\FinalProject\\Shoppe_WebAPI_Server\\Shoppe_WebAPI_Server\\Controllers\\OrdersController.cs",
+              "RelativeDocumentMoniker": "Controllers\\OrdersController.cs",
+              "ToolTip": "C:\\Users\\logeshwaranv\\Desktop\\ChapterEnd\\FinalProject\\Shoppe_WebAPI_Server\\Shoppe_WebAPI_Server\\Controllers\\OrdersController.cs",
+              "RelativeToolTip": "Controllers\\OrdersController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAIgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-23T12:32:03.424Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "LoginResponseDto.cs",
+              "DocumentMoniker": "C:\\Users\\logeshwaranv\\Desktop\\ChapterEnd\\FinalProject\\Shoppe_WebAPI_Server\\Shoppe_WebAPI_Server\\DTOs\\LoginResponseDto.cs",
+              "RelativeDocumentMoniker": "DTOs\\LoginResponseDto.cs",
+              "ToolTip": "C:\\Users\\logeshwaranv\\Desktop\\ChapterEnd\\FinalProject\\Shoppe_WebAPI_Server\\Shoppe_WebAPI_Server\\DTOs\\LoginResponseDto.cs",
+              "RelativeToolTip": "DTOs\\LoginResponseDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-25T10:52:38.003Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "LoginRequestDto.cs",
+              "DocumentMoniker": "C:\\Users\\logeshwaranv\\Desktop\\ChapterEnd\\FinalProject\\Shoppe_WebAPI_Server\\Shoppe_WebAPI_Server\\DTOs\\Auth\\LoginRequestDto.cs",
+              "RelativeDocumentMoniker": "DTOs\\Auth\\LoginRequestDto.cs",
+              "ToolTip": "C:\\Users\\logeshwaranv\\Desktop\\ChapterEnd\\FinalProject\\Shoppe_WebAPI_Server\\Shoppe_WebAPI_Server\\DTOs\\Auth\\LoginRequestDto.cs",
+              "RelativeToolTip": "DTOs\\Auth\\LoginRequestDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-23T20:52:03.828Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "LoginDto.cs",
+              "DocumentMoniker": "C:\\Users\\logeshwaranv\\Desktop\\ChapterEnd\\FinalProject\\Shoppe_WebAPI_Server\\Shoppe_WebAPI_Server\\DTOs\\LoginDto.cs",
+              "RelativeDocumentMoniker": "DTOs\\LoginDto.cs",
+              "ToolTip": "C:\\Users\\logeshwaranv\\Desktop\\ChapterEnd\\FinalProject\\Shoppe_WebAPI_Server\\Shoppe_WebAPI_Server\\DTOs\\LoginDto.cs",
+              "RelativeToolTip": "DTOs\\LoginDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-25T10:53:09.064Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "HomeProductDto.cs",
+              "DocumentMoniker": "C:\\Users\\logeshwaranv\\Desktop\\ChapterEnd\\FinalProject\\Shoppe_WebAPI_Server\\Shoppe_WebAPI_Server\\DTOs\\HomeProductDto.cs",
+              "RelativeDocumentMoniker": "DTOs\\HomeProductDto.cs",
+              "ToolTip": "C:\\Users\\logeshwaranv\\Desktop\\ChapterEnd\\FinalProject\\Shoppe_WebAPI_Server\\Shoppe_WebAPI_Server\\DTOs\\HomeProductDto.cs",
+              "RelativeToolTip": "DTOs\\HomeProductDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-23T06:33:56.928Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "ForgetPasswordRequestDto.cs",
+              "DocumentMoniker": "C:\\Users\\logeshwaranv\\Desktop\\ChapterEnd\\FinalProject\\Shoppe_WebAPI_Server\\Shoppe_WebAPI_Server\\DTOs\\Auth\\ForgetPasswordRequestDto.cs",
+              "RelativeDocumentMoniker": "DTOs\\Auth\\ForgetPasswordRequestDto.cs",
+              "ToolTip": "C:\\Users\\logeshwaranv\\Desktop\\ChapterEnd\\FinalProject\\Shoppe_WebAPI_Server\\Shoppe_WebAPI_Server\\DTOs\\Auth\\ForgetPasswordRequestDto.cs",
+              "RelativeToolTip": "DTOs\\Auth\\ForgetPasswordRequestDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-25T10:37:23.7Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "CustomerRegisterDto.cs",
+              "DocumentMoniker": "C:\\Users\\logeshwaranv\\Desktop\\ChapterEnd\\FinalProject\\Shoppe_WebAPI_Server\\Shoppe_WebAPI_Server\\DTOs\\CustomerRegisterDto.cs",
+              "RelativeDocumentMoniker": "DTOs\\CustomerRegisterDto.cs",
+              "ToolTip": "C:\\Users\\logeshwaranv\\Desktop\\ChapterEnd\\FinalProject\\Shoppe_WebAPI_Server\\Shoppe_WebAPI_Server\\DTOs\\CustomerRegisterDto.cs",
+              "RelativeToolTip": "DTOs\\CustomerRegisterDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-23T07:45:03.159Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "CustomerProductsController.cs",
+              "DocumentMoniker": "C:\\Users\\logeshwaranv\\Desktop\\ChapterEnd\\FinalProject\\Shoppe_WebAPI_Server\\Shoppe_WebAPI_Server\\Controllers\\Customer\\CustomerProductsController.cs",
+              "RelativeDocumentMoniker": "Controllers\\Customer\\CustomerProductsController.cs",
+              "ToolTip": "C:\\Users\\logeshwaranv\\Desktop\\ChapterEnd\\FinalProject\\Shoppe_WebAPI_Server\\Shoppe_WebAPI_Server\\Controllers\\Customer\\CustomerProductsController.cs",
+              "RelativeToolTip": "Controllers\\Customer\\CustomerProductsController.cs",
+              "ViewState": "AgIAAEIAAAAAAAAAAAAowDIAAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-23T06:18:55.896Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "CustomerFeaturesController.cs",
+              "DocumentMoniker": "C:\\Users\\logeshwaranv\\Desktop\\ChapterEnd\\FinalProject\\Shoppe_WebAPI_Server\\Shoppe_WebAPI_Server\\Controllers\\Customer\\CustomerFeaturesController.cs",
+              "RelativeDocumentMoniker": "Controllers\\Customer\\CustomerFeaturesController.cs",
+              "ToolTip": "C:\\Users\\logeshwaranv\\Desktop\\ChapterEnd\\FinalProject\\Shoppe_WebAPI_Server\\Shoppe_WebAPI_Server\\Controllers\\Customer\\CustomerFeaturesController.cs",
+              "RelativeToolTip": "Controllers\\Customer\\CustomerFeaturesController.cs",
+              "ViewState": "AgIAAKUAAAAAAAAAAAAmwAsAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-23T10:47:05.821Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "CustomerDashboardController.cs",
+              "DocumentMoniker": "C:\\Users\\logeshwaranv\\Desktop\\ChapterEnd\\FinalProject\\Shoppe_WebAPI_Server\\Shoppe_WebAPI_Server\\Controllers\\Customer\\CustomerDashboardController.cs",
+              "RelativeDocumentMoniker": "Controllers\\Customer\\CustomerDashboardController.cs",
+              "ToolTip": "C:\\Users\\logeshwaranv\\Desktop\\ChapterEnd\\FinalProject\\Shoppe_WebAPI_Server\\Shoppe_WebAPI_Server\\Controllers\\Customer\\CustomerDashboardController.cs",
+              "RelativeToolTip": "Controllers\\Customer\\CustomerDashboardController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-25T12:09:48.673Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "CompareProductDto.cs",
+              "DocumentMoniker": "C:\\Users\\logeshwaranv\\Desktop\\ChapterEnd\\FinalProject\\Shoppe_WebAPI_Server\\Shoppe_WebAPI_Server\\DTOs\\CompareProductDto.cs",
+              "RelativeDocumentMoniker": "DTOs\\CompareProductDto.cs",
+              "ToolTip": "C:\\Users\\logeshwaranv\\Desktop\\ChapterEnd\\FinalProject\\Shoppe_WebAPI_Server\\Shoppe_WebAPI_Server\\DTOs\\CompareProductDto.cs",
+              "RelativeToolTip": "DTOs\\CompareProductDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-24T10:20:25.534Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "CompareController.cs",
+              "DocumentMoniker": "C:\\Users\\logeshwaranv\\Desktop\\ChapterEnd\\FinalProject\\Shoppe_WebAPI_Server\\Shoppe_WebAPI_Server\\Controllers\\Customer\\CompareController.cs",
+              "RelativeDocumentMoniker": "Controllers\\Customer\\CompareController.cs",
+              "ToolTip": "C:\\Users\\logeshwaranv\\Desktop\\ChapterEnd\\FinalProject\\Shoppe_WebAPI_Server\\Shoppe_WebAPI_Server\\Controllers\\Customer\\CompareController.cs",
+              "RelativeToolTip": "Controllers\\Customer\\CompareController.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAE4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-24T10:20:12.048Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "AuthController.cs",
+              "DocumentMoniker": "C:\\Users\\logeshwaranv\\Desktop\\ChapterEnd\\FinalProject\\Shoppe_WebAPI_Server\\Shoppe_WebAPI_Server\\Controllers\\Auth\\AuthController.cs",
+              "RelativeDocumentMoniker": "Controllers\\Auth\\AuthController.cs",
+              "ToolTip": "C:\\Users\\logeshwaranv\\Desktop\\ChapterEnd\\FinalProject\\Shoppe_WebAPI_Server\\Shoppe_WebAPI_Server\\Controllers\\Auth\\AuthController.cs",
+              "RelativeToolTip": "Controllers\\Auth\\AuthController.cs",
+              "ViewState": "AgIAAEgAAAAAAAAAAAAowBIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-23T20:53:16.787Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "AdminRetailersController.cs",
+              "DocumentMoniker": "C:\\Users\\logeshwaranv\\Desktop\\ChapterEnd\\FinalProject\\Shoppe_WebAPI_Server\\Shoppe_WebAPI_Server\\Controllers\\Admin\\AdminRetailersController.cs",
+              "RelativeDocumentMoniker": "Controllers\\Admin\\AdminRetailersController.cs",
+              "ToolTip": "C:\\Users\\logeshwaranv\\Desktop\\ChapterEnd\\FinalProject\\Shoppe_WebAPI_Server\\Shoppe_WebAPI_Server\\Controllers\\Admin\\AdminRetailersController.cs",
+              "RelativeToolTip": "Controllers\\Admin\\AdminRetailersController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-23T16:48:49.99Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "AdminRegisterDto.cs",
+              "DocumentMoniker": "C:\\Users\\logeshwaranv\\Desktop\\ChapterEnd\\FinalProject\\Shoppe_WebAPI_Server\\Shoppe_WebAPI_Server\\DTOs\\AdminRegisterDto.cs",
+              "RelativeDocumentMoniker": "DTOs\\AdminRegisterDto.cs",
+              "ToolTip": "C:\\Users\\logeshwaranv\\Desktop\\ChapterEnd\\FinalProject\\Shoppe_WebAPI_Server\\Shoppe_WebAPI_Server\\DTOs\\AdminRegisterDto.cs",
+              "RelativeToolTip": "DTOs\\AdminRegisterDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-23T07:45:57.634Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "AdminProductsController.cs",
+              "DocumentMoniker": "C:\\Users\\logeshwaranv\\Desktop\\ChapterEnd\\FinalProject\\Shoppe_WebAPI_Server\\Shoppe_WebAPI_Server\\Controllers\\Admin\\AdminProductsController.cs",
+              "RelativeDocumentMoniker": "Controllers\\Admin\\AdminProductsController.cs",
+              "ToolTip": "C:\\Users\\logeshwaranv\\Desktop\\ChapterEnd\\FinalProject\\Shoppe_WebAPI_Server\\Shoppe_WebAPI_Server\\Controllers\\Admin\\AdminProductsController.cs",
+              "RelativeToolTip": "Controllers\\Admin\\AdminProductsController.cs",
+              "ViewState": "AgIAAB8AAAAAAAAAAAAgwA8AAABGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-23T10:32:47.632Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "AdminOrdersController.cs",
+              "DocumentMoniker": "C:\\Users\\logeshwaranv\\Desktop\\ChapterEnd\\FinalProject\\Shoppe_WebAPI_Server\\Shoppe_WebAPI_Server\\Controllers\\Admin\\AdminOrdersController.cs",
+              "RelativeDocumentMoniker": "Controllers\\Admin\\AdminOrdersController.cs",
+              "ToolTip": "C:\\Users\\logeshwaranv\\Desktop\\ChapterEnd\\FinalProject\\Shoppe_WebAPI_Server\\Shoppe_WebAPI_Server\\Controllers\\Admin\\AdminOrdersController.cs",
+              "RelativeToolTip": "Controllers\\Admin\\AdminOrdersController.cs",
+              "ViewState": "AgIAADYAAAAAAAAAAAAowA4AAABFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-23T20:13:10.183Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "AdminDashboardController.cs",
+              "DocumentMoniker": "C:\\Users\\logeshwaranv\\Desktop\\ChapterEnd\\FinalProject\\Shoppe_WebAPI_Server\\Shoppe_WebAPI_Server\\Controllers\\Admin\\AdminDashboardController.cs",
+              "RelativeDocumentMoniker": "Controllers\\Admin\\AdminDashboardController.cs",
+              "ToolTip": "C:\\Users\\logeshwaranv\\Desktop\\ChapterEnd\\FinalProject\\Shoppe_WebAPI_Server\\Shoppe_WebAPI_Server\\Controllers\\Admin\\AdminDashboardController.cs",
+              "RelativeToolTip": "Controllers\\Admin\\AdminDashboardController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-23T19:45:33.31Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "AccountRegisterDto.cs",
+              "DocumentMoniker": "C:\\Users\\logeshwaranv\\Desktop\\ChapterEnd\\FinalProject\\Shoppe_WebAPI_Server\\Shoppe_WebAPI_Server\\DTOs\\AccountRegisterDto.cs",
+              "RelativeDocumentMoniker": "DTOs\\AccountRegisterDto.cs",
+              "ToolTip": "C:\\Users\\logeshwaranv\\Desktop\\ChapterEnd\\FinalProject\\Shoppe_WebAPI_Server\\Shoppe_WebAPI_Server\\DTOs\\AccountRegisterDto.cs",
+              "RelativeToolTip": "DTOs\\AccountRegisterDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-23T07:34:59.463Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "AccountController.cs",
+              "DocumentMoniker": "C:\\Users\\logeshwaranv\\Desktop\\ChapterEnd\\FinalProject\\Shoppe_WebAPI_Server\\Shoppe_WebAPI_Server\\Controllers\\AccountController.cs",
+              "RelativeDocumentMoniker": "Controllers\\AccountController.cs",
+              "ToolTip": "C:\\Users\\logeshwaranv\\Desktop\\ChapterEnd\\FinalProject\\Shoppe_WebAPI_Server\\Shoppe_WebAPI_Server\\Controllers\\AccountController.cs",
+              "RelativeToolTip": "Controllers\\AccountController.cs",
+              "ViewState": "AgIAAIUAAAAAAAAAAAAcwIQAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-23T07:53:45.957Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "Web.config",
+              "DocumentMoniker": "C:\\Users\\logeshwaranv\\Desktop\\ChapterEnd\\FinalProject\\Shoppe_WebAPI_Server\\Shoppe_WebAPI_Server\\Web.config",
+              "RelativeDocumentMoniker": "Web.config",
+              "ToolTip": "C:\\Users\\logeshwaranv\\Desktop\\ChapterEnd\\FinalProject\\Shoppe_WebAPI_Server\\Shoppe_WebAPI_Server\\Web.config",
+              "RelativeToolTip": "Web.config",
+              "ViewState": "AgIAADwAAAAAAAAAAAAAAE4AAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
+              "WhenOpened": "2026-01-23T21:23:44.802Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "ShoppeDBModel.edmx [Diagram1]",
+              "DocumentMoniker": "C:\\Users\\logeshwaranv\\Desktop\\ChapterEnd\\FinalProject\\Shoppe_WebAPI_Server\\Shoppe_WebAPI_Server\\Models\\ShoppeDBModel.edmx",
+              "RelativeDocumentMoniker": "Models\\ShoppeDBModel.edmx",
+              "ToolTip": "C:\\Project\\Shoppe_WebAPI_Server\\Models\\ShoppeDBModel.edmx [Diagram1]",
+              "RelativeToolTip": "..\\..\\..\\..\\..\\..\\..\\Project\\Shoppe_WebAPI_Server\\Models\\ShoppeDBModel.edmx [Diagram1]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001116|",
+              "WhenOpened": "2026-01-25T17:48:12.756Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

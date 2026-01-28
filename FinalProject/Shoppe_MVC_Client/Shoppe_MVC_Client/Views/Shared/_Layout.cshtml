@@ -1,0 +1,48 @@
+﻿@{
+    Layout = null;
+    var title = (ViewBag.Title ?? "Shoppe").ToString();
+}
+
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8" />
+    <title>@title - Shoppe</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+
+   
+    @Styles.Render("~/Content/css")
+    @Scripts.Render("~/bundles/modernizr")
+
+    
+</head>
+<body>
+    @Html.Partial("_Navbar")
+
+    <div class="container mt-4">
+        @RenderBody()
+    </div>
+
+    @Html.Partial("_LoginRequiredModal")
+
+
+
+
+    @Scripts.Render("~/bundles/jquery")
+
+
+    
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/popper.js/1.16.1/umd/popper.min.js"
+            integrity="sha512-/QZ9HNEqX+X9Rj3S/xPbb6S9v/7QCVVkOChk7e9CqEZg/o5r5L4pJXpU+KhoOR2wKRZz3U6qwingO8OqBeFgNQ=="
+            crossorigin="anonymous"></script>
+
+
+    @Scripts.Render("~/bundles/bootstrap")
+
+
+
+
+
+    @RenderSection("scripts", required: false)
+</body>
+</html>

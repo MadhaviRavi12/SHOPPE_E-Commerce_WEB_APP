@@ -1,0 +1,63 @@
+﻿@model Shoppe_MVC_Client.Services.AdminOrderDetailsDto
+@{
+    ViewBag.Title = "Order Details";
+}
+<h3>Order #@Model.OrderId</h3>
+
+<div class="card p-3 mb-3">
+    <div class="row">
+        <div class="col-md-4">
+            <div><strong>Status:</strong> @Model.OrderStatus</div>
+            <div><strong>Date:</strong> @Model.OrderDate.ToLocalTime().ToString("dd-MMM-yyyy HH:mm")</div>
+            <div><strong>Total:</strong> ₹@Model.TotalAmount</div>
+        </div>
+        <div class="col-md-4">
+            <div><strong>Customer ID:</strong> @Model.Customer.CustomerId</div>
+            <div><strong>Email:</strong> @Model.Customer.Email</div>
+            <div><strong>Mobile:</strong> @Model.Customer.Mobile</div>
+        </div>
+        <div class="col-md-4">
+            <div class="font-weight-bold mb-1">Update Status</div>
+            @using (Html.BeginForm("UpdateOrderStatus", "Admin", FormMethod.Post))
+            {
+                <input type="hidden" name="orderId" value="@Model.OrderId" />
+                <div class="form-row">
+                    <div class="col">
+                        <select class="form-control" name="status">
+                            <option @((Model.OrderStatus == "Approved") ? "selected" : "")>Approved</option>
+                            <option @((Model.OrderStatus == "Dispatched") ? "selected" : "")>Dispatched</option>
+                            <option @((Model.OrderStatus == "Delivered") ? "selected" : "")>Delivered</option>
+                            <option @((Model.OrderStatus == "Cancelled") ? "selected" : "")>Cancelled</option>
+                        </select>
+                    </div>
+                    <div class="col">
+                        <input class="form-control" type="text" name="remarks" placeholder="Remarks (optional)" />
+                    </div>
+                    <div class="col-auto">
+                        <button class="btn btn-sm btn-primary">Update</button>
+                    </div>
+                </div>
+            }
+        </div>
+    </div>
+</div>
+
+<h5>Items</h5>
+<table class="table table-sm">
+    <thead class="thead-light">
+        <tr><th>Product</th><th>Qty</th><th>Price</th><th>Total</th></tr>
+    </thead>
+    <tbody>
+        @foreach (var it in Model.Items)
+        {
+            <tr>
+                <td>@it.ProductName</td>
+                <td>@it.Quantity</td>
+                <td>₹@it.Price</td>
+                <td>₹@it.Total</td>
+            </tr>
+        }
+    </tbody>
+</table>
+
+<a class="btn btn-outline-secondary" href="@Url.Action("Orders","Admin")">Back to Orders</a>

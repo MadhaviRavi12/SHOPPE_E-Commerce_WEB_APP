@@ -1,0 +1,45 @@
+﻿@model Shoppe_MVC_Client.Models.Auth.RetailerRegisterDto
+@{
+    ViewBag.Title = "Retailer Signup";
+}
+<h3>Retailer Signup</h3>
+
+@using (Html.BeginForm("RetailerRegister", "Auth", FormMethod.Post, new { @class = "card p-4 col-md-8" }))
+{
+    <div class="form-row">
+        <div class="form-group col-md-6">
+            @Html.LabelFor(m => m.RetailerName)
+            @Html.TextBoxFor(m => m.RetailerName, new { @class = "form-control" })
+        </div>
+        <div class="form-group col-md-6">
+            @Html.LabelFor(m => m.BusinessName)
+            @Html.TextBoxFor(m => m.BusinessName, new { @class = "form-control" })
+        </div>
+    </div>
+
+    <div class="form-row">
+        <div class="form-group col-md-6">
+            @Html.LabelFor(m => m.Email)
+            @Html.TextBoxFor(m => m.Email, new { @class = "form-control" })
+        </div>
+        <div class="form-group col-md-6">
+            @Html.LabelFor(m => m.Password)
+            @Html.PasswordFor(m => m.Password, new { @class = "form-control" })
+        </div>
+    </div>
+
+    <div class="form-row">
+        <div class="form-group col-md-6">
+            @Html.LabelFor(m => m.Mobile)
+            @Html.TextBoxFor(m => m.Mobile, new { @class = "form-control" })
+        </div>
+        <div class="form-group col-md-6">
+            @Html.LabelFor(m => m.Address)
+            @Html.TextBoxFor(m => m.Address, new { @class = "form-control" })
+        </div>
+    </div>
+
+    <button class="btn btn-success">Register</button>
+    <a class="btn btn-link" href="@Url.Action("RetailerLogin","Auth")">Already registered? Login</a>
+    <small class="text-muted d-block mt-2">Admin approval is required after signup.</small>
+}

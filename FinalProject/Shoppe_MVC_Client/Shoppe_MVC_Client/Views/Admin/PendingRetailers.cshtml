@@ -1,0 +1,42 @@
+﻿@model IEnumerable<Shoppe_MVC_Client.Services.PendingRetailerDto>
+@{
+    ViewBag.Title = "Pending Retailers";
+    var items = Model ?? Enumerable.Empty<Shoppe_MVC_Client.Services.PendingRetailerDto>();
+}
+
+<h3>Pending Retailers</h3>
+
+@if (!items.Any())
+{
+    <div class="alert alert-success">No pending retailers 🎉</div>
+}
+else
+{
+    <table class="table table-striped">
+        <thead class="thead-light">
+            <tr>
+                <th>Retailer Id</th>
+                <th>Name</th>
+                <th>Business</th>
+                <th></th>
+            </tr>
+        </thead>
+        <tbody>
+            @foreach (var r in items)
+            {
+                <tr>
+                    <td>@r.RetailerId</td>
+                    <td>@r.RetailerName</td>
+                    <td>@r.BusinessName</td>
+                    <td>
+                        @using (Html.BeginForm("ApproveRetailer", "Admin", FormMethod.Post))
+                        {
+                            <input type="hidden" name="id" value="@r.RetailerId" />
+                            <button class="btn btn-sm btn-success">Approve</button>
+                        }
+                    </td>
+                </tr>
+            }
+        </tbody>
+    </table>
+}

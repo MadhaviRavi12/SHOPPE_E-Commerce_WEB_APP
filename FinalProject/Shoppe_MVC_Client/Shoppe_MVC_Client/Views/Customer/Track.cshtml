@@ -1,0 +1,53 @@
+﻿@model IEnumerable<Shoppe_MVC_Client.Models.OrderTimelineDto>
+@{
+    ViewBag.Title = "Track Order";
+    var steps = Model ?? Enumerable.Empty<Shoppe_MVC_Client.Models.OrderTimelineDto>();
+}
+
+<h3>Track Order</h3>
+
+@if (TempData["Err"] != null)
+{
+    <div class="alert alert-danger">@TempData["Err"]</div>
+}
+
+@if (!steps.Any())
+{
+    <div class="alert alert-info">No tracking events available yet for this order.</div>
+}
+else
+{
+    <ul class="list-group mb-3">
+        @foreach (var s in steps)
+        {
+            <li class="list-group-item d-flex justify-content-between align-items-center">
+                <div>
+                    <div class="fw-bold">@s.OrderStatus</div>
+                    <div class="text-muted small">@s.StatusDate.ToLocalTime().ToString("dd-MMM-yyyy HH:mm")</div>
+                    @if (!string.IsNullOrWhiteSpace(s.Remarks))
+                    {
+                        <div class="small">@s.Remarks</div>
+                    }
+                </div>
+                <span class="badge bg-primary rounded-pill">●</span>
+            </li>
+        }
+    </ul>
+}
+
+@Html.ActionLink("Back to Orders", "Orders", "Customer", null, new { @class = "btn btn-outline-secondary" })
+
+@section scripts{
+    <script>
+  
+  (function(){
+    var lis = document.querySelectorAll(".list-group li");
+    if (!lis || lis.length === 0) return;
+    var last = lis[lis.length - 1];
+    last.className += " active";
+    
+    last.style.backgroundColor = "#e8f0ff";
+    last.style.borderColor = "#cfe0ff";
+  })();
+    </script>
+}

@@ -1,0 +1,48 @@
+﻿@model Shoppe_MVC_Client.Services.ProductAddRequest
+@{
+    ViewBag.Title = "Add Product";
+}
+<h3>Add Product</h3>
+
+@if (TempData["Err"] != null)
+{<div class="alert alert-danger">@TempData["Err"]</div>}
+@if (TempData["Msg"] != null)
+{<div class="alert alert-success">@TempData["Msg"]</div>}
+
+@using (Html.BeginForm("AddProduct", "Retailer", FormMethod.Post, new { @class = "card p-4" }))
+{
+    <div class="form-row">
+        <div class="form-group col-md-6">
+            @Html.LabelFor(x => x.ProductName)
+            @Html.TextBoxFor(x => x.ProductName, new { @class = "form-control" })
+        </div>
+        <div class="form-group col-md-6">
+            @Html.Label("CategoryId", "Category (Id)")
+            @Html.TextBoxFor(x => x.CategoryId, new { @class = "form-control", type = "number", min = "1", max="6" , placeholder = "Enter Category Id" })
+            <small class="text-muted">Use existing CategoryId from the DB.</small>
+        </div>
+    </div>
+
+    <div class="form-group">
+        @Html.LabelFor(x => x.Description)
+        @Html.TextAreaFor(x => x.Description, 3, 80, new { @class = "form-control" })
+    </div>
+
+    <div class="form-row">
+        <div class="form-group col-md-4">
+            @Html.LabelFor(x => x.Price)
+            @Html.TextBoxFor(x => x.Price, new { @class = "form-control", type = "number", step = "0.01", min = "0" })
+        </div>
+        <div class="form-group col-md-4">
+            @Html.LabelFor(x => x.Quantity)
+            @Html.TextBoxFor(x => x.Quantity, new { @class = "form-control", type = "number", min = "0" })
+        </div>
+        <div class="form-group col-md-4">
+            @Html.LabelFor(x => x.ImageUrl)
+            @Html.TextBoxFor(x => x.ImageUrl, new { @class = "form-control" })
+        </div>
+    </div>
+
+    <button class="btn btn-success">Submit for Approval</button>
+    <a class="btn btn-outline-secondary" href="@Url.Action("MyProducts","Retailer")">Cancel</a>
+}
